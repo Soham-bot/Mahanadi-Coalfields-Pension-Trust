@@ -1,0 +1,5 @@
+cell,count,share_of_400,pensioner_impact,risk_level,required_response
+Faithful & Correct,262,65.50%,"Accurate, context-backed guidance (e.g., correct life certificate deadline with cited rule)",Low,Maintain quality; monitor for regressions
+Faithful & Incorrect,58,14.50%,"Confident, well-cited wrong guidance (e.g., outdated commutation factor or wrong scheme rule)",Critical (Highest),"Fix corpus versioning, scheme metadata filters, and exception prompting; track reference correctness"
+Unfaithful & Correct,31,7.75%,"Right answer by luck or mis-cited source (e.g., general pension rule with wrong/missing chunk)",Medium-High (Latent),Enforce strict grounding with refusal on missing context and post-generation citation checking
+Unfaithful & Incorrect,49,12.25%,"Hallucinated wrong guidance unsupported by context (e.g., fabricated dearness relief rate)",High (Obvious Failure),Apply strict grounding and refusal gate; conduct root-cause audit of these 49 cases

@@ -1,0 +1,15 @@
+doc_id,title,scheme,circular_no,issue_date,effective_from,effective_to,superseded_by,synthetic_notice
+DOC01,Commutation of Basic Pension and Restoration Schedule (2021 Policy),CRSS,SYN-CRSS-2021-01,2021-03-15,2021-04-01,2024-03-31,DOC02,Synthetic data created for academic demonstration
+DOC02,Revised Commutation Limit and Twelve-Year Restoration Policy (Supersedes SYN-CRSS-2021-01),CRSS,SYN-CRSS-2024-04,2024-03-20,2024-04-01,2099-12-31,,Synthetic data created for academic demonstration
+DOC03,Dearness Relief Revision for CRSS Pensioners (2022 Schedule),CRSS,SYN-CRSS-2022-07,2022-06-22,2022-07-01,2025-06-30,DOC04,Synthetic data created for academic demonstration
+DOC04,Revised Dearness Relief Rate at 52 Percent for CRSS Pensioners (Supersedes SYN-CRSS-2022-07),CRSS,SYN-CRSS-2025-07,2025-06-25,2025-07-01,2099-12-31,,Synthetic data created for academic demonstration
+DOC05,Annual Physical Life Certificate Submission Procedure (2021 Policy),CDFSS,SYN-CDFSS-2021-10,2021-09-18,2021-10-01,2024-09-30,DOC06,Synthetic data created for academic demonstration
+DOC06,Extended Life Certificate Window and Biometric Verification (Supersedes SYN-CDFSS-2021-10),CDFSS,SYN-CDFSS-2024-10,2024-09-20,2024-10-01,2099-12-31,,Synthetic data created for academic demonstration
+DOC07,Annual Outpatient Medical Allowance under CRSS,CRSS,SYN-CRSS-2023-02,2022-12-20,2023-01-01,2099-12-31,,Synthetic data created for academic demonstration
+DOC08,Annual Outpatient Medical Allowance under CDFSS,CDFSS,SYN-CDFSS-2023-02,2022-12-20,2023-01-01,2099-12-31,,Synthetic data created for academic demonstration
+DOC09,Minimum Monthly Pension Floor and Arrears Claim Window under CRSS,CRSS,SYN-CRSS-2024-01,2023-12-18,2024-01-01,2099-12-31,,Synthetic data created for academic demonstration
+DOC10,Minimum Family Pension Floor and Arrears Claim Window under CDFSS,CDFSS,SYN-CDFSS-2024-01,2023-12-18,2024-01-01,2099-12-31,,Synthetic data created for academic demonstration
+DOC11,Self-Service Bank Account Update SLA and Process under CRSS,CRSS,SYN-CRSS-2024-06,2024-05-24,2024-06-01,2099-12-31,,Synthetic data created for academic demonstration
+DOC12,Mandatory KYC Verification and SLA for Bank Account Changes under CDFSS,CDFSS,SYN-CDFSS-2024-06,2024-05-24,2024-06-01,2099-12-31,,Synthetic data created for academic demonstration
+DOC13,Age-Linked Additional Pension Allowance for Senior CRSS Retirees,CRSS,SYN-CRSS-2025-01,2024-12-15,2025-01-01,2099-12-31,,Synthetic data created for academic demonstration
+DOC14,Funeral Grant and Age-80 Supplement under CDFSS,CDFSS,SYN-CDFSS-2025-01,2024-12-15,2025-01-01,2099-12-31,,Synthetic data created for academic demonstration

@@ -1,0 +1,7 @@
+stage,n,fc,fi,uc,ui,faithfulness_rate_pct,correctness_rate_pct,p_correct_given_faithful_pct,p_correct_given_unfaithful_pct,agreement_rate_pct,refusal_count,outdated_circular_errors,different_scheme_errors,missing_exception_errors,general_knowledge_errors,wrong_citation_errors,synthetic_notice
+Stage 0: Baseline (Naive),30,7,22,0,1,96.67%,23.33%,24.14%,0.00%,26.67%,8,4,1,12,1,0,Synthetic data created for academic demonstration
+Stage 1: + Version Control,30,7,23,0,0,100.00%,23.33%,23.33%,0.00%,23.33%,4,0,1,17,1,0,Synthetic data created for academic demonstration
+Stage 2: + Scheme Filter,30,7,23,0,0,100.00%,23.33%,23.33%,0.00%,23.33%,4,0,0,18,1,0,Synthetic data created for academic demonstration
+Stage 3: + Exception Chunking & Prompt,30,25,5,0,0,100.00%,83.33%,83.33%,0.00%,83.33%,5,0,0,0,0,0,Synthetic data created for academic demonstration
+Stage 4: + Strict Grounding & Refusal,30,30,0,0,0,100.00%,100.00%,100.00%,0.00%,100.00%,5,0,0,0,0,0,Synthetic data created for academic demonstration
+Stage 5: + Agentic Self-Check (Full Improved),30,30,0,0,0,100.00%,100.00%,100.00%,0.00%,100.00%,5,0,0,0,0,0,Synthetic data created for academic demonstration

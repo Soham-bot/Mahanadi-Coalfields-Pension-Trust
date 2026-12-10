@@ -1,0 +1,32 @@
+CASE STUDY 120 - DATA INTEGRITY CHECKS
+================================================
+Table 140.1 Verification:
+  Faithful & Correct   : 262
+  Faithful & Incorrect : 58
+  Unfaithful & Correct : 31
+  Unfaithful & Incorrect: 49
+  Row Total Faithful   : 320
+  Row Total Unfaithful : 80
+  Col Total Correct    : 293
+  Col Total Incorrect  : 107
+  Grand Total          : 400
+
+Table 140.2 Verification:
+  Faithful-but-incorrect cause sum : 58 (matches cell 58)
+  Correct-but-unfaithful cause sum : 31 (matches cell 31)
+  Total investigated off-diagonals: 89
+
+All Assertions:
+  [PASS] Grand total == 400 (observed=400)
+  [PASS] Row total Faithful == 320 (observed=320)
+  [PASS] Row total Unfaithful == 80 (observed=80)
+  [PASS] Column total Correct == 293 (observed=293)
+  [PASS] Column total Incorrect == 107 (observed=107)
+  [PASS] Faithful-but-incorrect causes sum == 58 (causes_sum=58, cell=58)
+  [PASS] Correct-but-unfaithful causes sum == 31 (causes_sum=31, cell=31)
+  [PASS] Investigated off-diagonal total == 89 (observed=89)
+
+Data Limitations Recorded:
+  1. The 49 Unfaithful-and-Incorrect answers have no cause breakdown in Table 140.2.
+  2. The 262 Faithful-and-Correct answers were not investigated for latent issues (such as redundant context or borderline phrasing).
+  3. Case Study 120 header vs. Task 140.1-140.5 numbering discrepancy is preserved verbatim as instructed.

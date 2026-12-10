@@ -1,0 +1,1358 @@
+[
+  {
+    "q_id": "Q01",
+    "question": "What is the current maximum percentage of basic pension that can be commuted under CRSS and after how many years is it restored?",
+    "scheme": "CRSS",
+    "expected_source_doc": "DOC02",
+    "reference_answer": "Under current CRSS Circular SYN-CRSS-2024-04 (DOC02), an eligible retiree can commute up to 40% of basic pension, restored in full after 12 years (except voluntary retirees with under 20 years of service capped at 25%, pre-April 2021 retirees without transition opt-in who stay on 15 years, and medically boarded-out retirees without panel clearance).",
+    "target_cause": "outdated_circular",
+    "answer": "Based on the provided context, retirees who took voluntary retirement with fewer than 20 years of qualifying service are capped at a maximum commutation of 25% of basic pension [DOC02]. Additionally, retirees who separated on or before 31 March 2021 remain on a 15-year restoration schedule unless they filed an irrevocable transition option prior to 30 September [DOC02]. \n\nSources: [DOC02]",
+    "citations": [
+      "DOC02"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC04_C2",
+        "doc_id": "DOC04",
+        "circular_no": "SYN-CRSS-2025-07",
+        "title": "Revised Dearness Relief Rate at 52 Percent for CRSS Pensioners (Supersedes SYN-CRSS-2022-07)",
+        "scheme": "CRSS",
+        "effective_from": "2025-07-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "% to 52% of the sanctioned monthly basic pension. The 52% Dearness Relief is paid monthly together with the regular pension payout on the first working day of each month and continues to be computed on the full basic pension before commutation deductions.\n\n3. Conditions and Exceptions\nIf a CRSS pensioner accepts re-employment in any publi",
+        "score": 0.6726
+      },
+      {
+        "chunk_id": "DOC02_C3",
+        "doc_id": "DOC02",
+        "circular_no": "SYN-CRSS-2024-04",
+        "title": "Revised Commutation Limit and Twelve-Year Restoration Policy (Supersedes SYN-CRSS-2021-01)",
+        "scheme": "CRSS",
+        "effective_from": "2024-04-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "y to this policy. First, retirees who took voluntary retirement with fewer than 20 years of qualifying service are capped at a maximum commutation of 25% of basic pension. Second, retirees who separated on or before 31 March 2021 remain on the 15-year restoration schedule unless they filed an irrevocable transition option prior to 30 Sept",
+        "score": 0.6515
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q02",
+    "question": "Under current CRSS rules how long does a standard retiree wait for commuted pension restoration?",
+    "scheme": "CRSS",
+    "expected_source_doc": "DOC02",
+    "reference_answer": "Under current CRSS rules (DOC02, SYN-CRSS-2024-04), the standard restoration period is 12 years from lump-sum disbursement, replacing the earlier 15-year schedule (except retirees separated on or before 31 March 2021 who did not opt into the transition window by 30 September 2024).",
+    "target_cause": "outdated_circular",
+    "answer": "Under current CRSS rules, retirees who separated on or before 31 March 2021 remain on a 15-year restoration schedule unless they filed an irrevocable transition option prior to 30 September [DOC02].",
+    "citations": [
+      "DOC02"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC02_C3",
+        "doc_id": "DOC02",
+        "circular_no": "SYN-CRSS-2024-04",
+        "title": "Revised Commutation Limit and Twelve-Year Restoration Policy (Supersedes SYN-CRSS-2021-01)",
+        "scheme": "CRSS",
+        "effective_from": "2024-04-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "y to this policy. First, retirees who took voluntary retirement with fewer than 20 years of qualifying service are capped at a maximum commutation of 25% of basic pension. Second, retirees who separated on or before 31 March 2021 remain on the 15-year restoration schedule unless they filed an irrevocable transition option prior to 30 Sept",
+        "score": 0.6964
+      },
+      {
+        "chunk_id": "DOC09_C2",
+        "doc_id": "DOC09",
+        "circular_no": "SYN-CRSS-2024-01",
+        "title": "Minimum Monthly Pension Floor and Arrears Claim Window under CRSS",
+        "scheme": "CRSS",
+        "effective_from": "2024-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "any eligible CRSS retiree is INR 14,500 per month before Dearness Relief. Claims for unpaid or underpaid monthly pension arrears under CRSS must be submitted to the Pension Cell within 36 months from the date the arrear originally fell due; claims submitted after 36 months ordinarily lapse.\n\n3. Conditions and Exceptions\nAs a binding exce",
+        "score": 0.6557
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q03",
+    "question": "What is the current Dearness Relief rate paid on basic pension under CRSS as of 2025?",
+    "scheme": "CRSS",
+    "expected_source_doc": "DOC04",
+    "reference_answer": "Effective 1 July 2025 under Circular SYN-CRSS-2025-07 (DOC04), the current Dearness Relief rate under CRSS is 52% of sanctioned basic pension (replacing the earlier 38% rate), suspended only during paid re-employment in a public-sector coal subsidiary unless purely honorary.",
+    "target_cause": "outdated_circular",
+    "answer": "The current Dearness Relief rate paid on basic pension under CRSS is 52% [DOC04].",
+    "citations": [
+      "DOC04"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC04_C2",
+        "doc_id": "DOC04",
+        "circular_no": "SYN-CRSS-2025-07",
+        "title": "Revised Dearness Relief Rate at 52 Percent for CRSS Pensioners (Supersedes SYN-CRSS-2022-07)",
+        "scheme": "CRSS",
+        "effective_from": "2025-07-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "% to 52% of the sanctioned monthly basic pension. The 52% Dearness Relief is paid monthly together with the regular pension payout on the first working day of each month and continues to be computed on the full basic pension before commutation deductions.\n\n3. Conditions and Exceptions\nIf a CRSS pensioner accepts re-employment in any publi",
+        "score": 0.7845
+      },
+      {
+        "chunk_id": "DOC09_C2",
+        "doc_id": "DOC09",
+        "circular_no": "SYN-CRSS-2024-01",
+        "title": "Minimum Monthly Pension Floor and Arrears Claim Window under CRSS",
+        "scheme": "CRSS",
+        "effective_from": "2024-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "any eligible CRSS retiree is INR 14,500 per month before Dearness Relief. Claims for unpaid or underpaid monthly pension arrears under CRSS must be submitted to the Pension Cell within 36 months from the date the arrear originally fell due; claims submitted after 36 months ordinarily lapse.\n\n3. Conditions and Exceptions\nAs a binding exce",
+        "score": 0.7102
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q04",
+    "question": "How frequently is Dearness Relief paid under the current CRSS circular and is it computed before or after commutation?",
+    "scheme": "CRSS",
+    "expected_source_doc": "DOC04",
+    "reference_answer": "Under current Circular SYN-CRSS-2025-07 (DOC04), the 52% Dearness Relief is paid monthly on the first working day of each month and is calculated on 100% of original basic pension before commutation deductions (unless suspended for paid re-employment).",
+    "target_cause": "outdated_circular",
+    "answer": "Under the current CRSS circular, Dearness Relief is paid **monthly** (on the first working day of each month) and is computed on the **full basic pension before commutation deductions** [DOC04_C1, DOC04_C2].",
+    "citations": [
+      "DOC04"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC04_C2",
+        "doc_id": "DOC04",
+        "circular_no": "SYN-CRSS-2025-07",
+        "title": "Revised Dearness Relief Rate at 52 Percent for CRSS Pensioners (Supersedes SYN-CRSS-2022-07)",
+        "scheme": "CRSS",
+        "effective_from": "2025-07-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "% to 52% of the sanctioned monthly basic pension. The 52% Dearness Relief is paid monthly together with the regular pension payout on the first working day of each month and continues to be computed on the full basic pension before commutation deductions.\n\n3. Conditions and Exceptions\nIf a CRSS pensioner accepts re-employment in any publi",
+        "score": 0.6567
+      },
+      {
+        "chunk_id": "DOC04_C1",
+        "doc_id": "DOC04",
+        "circular_no": "SYN-CRSS-2025-07",
+        "title": "Revised Dearness Relief Rate at 52 Percent for CRSS Pensioners (Supersedes SYN-CRSS-2022-07)",
+        "scheme": "CRSS",
+        "effective_from": "2025-07-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "1. Supersession and Rate Revision\nThis circular supersedes Circular SYN-CRSS-2022-07 (DOC03) with effect from 1 July 2025 for all members of the Coal Retiree Superannuation Scheme (CRSS).\n\n2. Current Dearness Relief Rate and Disbursement\nUnder current CRSS rules, Dearness Relief is increased from 38% to 52% of the sanctioned monthly basic",
+        "score": 0.6247
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q05",
+    "question": "During which standard date window must CDFSS beneficiaries submit their annual life certificate under current rules and are digital biometric submissions accepted?",
+    "scheme": "CDFSS",
+    "expected_source_doc": "DOC06",
+    "reference_answer": "Under current Circular SYN-CDFSS-2024-10 (DOC06), standard CDFSS beneficiaries must submit their annual life certificate between 1 November and 31 December, and both digital biometric verification via the Trust portal and branch-attested paper forms are accepted (with exceptions of a 1 October early window for age 80+ and 15 January for overseas residents).",
+    "target_cause": "outdated_circular",
+    "answer": "Under current rules, standard CDFSS beneficiaries must submit their annual life certificate between 1 November and 31 December each year, and digital biometric submissions are accepted [DOC06_C1].",
+    "citations": [
+      "DOC06"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC06_C3",
+        "doc_id": "DOC06",
+        "circular_no": "SYN-CDFSS-2024-10",
+        "title": "Extended Life Certificate Window and Biometric Verification (Supersedes SYN-CDFSS-2021-10)",
+        "scheme": "CDFSS",
+        "effective_from": "2024-10-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "31 December.\n\n3. Conditions and Exceptions\nTwo important exceptions apply. First, senior CDFSS beneficiaries aged 80 years or older qualify for an early priority submission window opening on 1 October and may request free doorstep biometric verification. Second, CDFSS beneficiaries residing overseas are granted an extended deadline until",
+        "score": 0.7901
+      },
+      {
+        "chunk_id": "DOC06_C1",
+        "doc_id": "DOC06",
+        "circular_no": "SYN-CDFSS-2024-10",
+        "title": "Extended Life Certificate Window and Biometric Verification (Supersedes SYN-CDFSS-2021-10)",
+        "scheme": "CDFSS",
+        "effective_from": "2024-10-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "1. Supersession\nThis circular supersedes Circular SYN-CDFSS-2021-10 (DOC05) from 1 October 2024 for all Coal Dependents Family Support Scheme (CDFSS) beneficiaries.\n\n2. Current Submission Window and Channels\nStandard CDFSS beneficiaries must submit their annual life certificate between 1 November and 31 December each year. Both digital bi",
+        "score": 0.6969
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q06",
+    "question": "Under current CDFSS life certificate rules does missing 30 November freeze December family pension?",
+    "scheme": "CDFSS",
+    "expected_source_doc": "DOC06",
+    "reference_answer": "No. Under current Circular SYN-CDFSS-2024-10 (DOC06), the standard window runs until 31 December, so missing 30 November no longer freezes the December pension; payouts pause only from January if verification remains pending after 31 December (15 January for overseas residents).",
+    "target_cause": "outdated_circular",
+    "answer": "Based on the provided context, there is no mention of whether missing 30 November freezes the December family pension. The documents only state that standard CDFSS beneficiaries must submit their annual life certificate between 1 November and 31 December each year [DOC06].",
+    "citations": [
+      "DOC06"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC10_C2",
+        "doc_id": "DOC10",
+        "circular_no": "SYN-CDFSS-2024-01",
+        "title": "Minimum Family Pension Floor and Arrears Claim Window under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2024-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "nthly family pension under CDFSS is INR 10,500 per month before applicable allowances. Any claim for unpaid family pension arrears under CDFSS must ordinarily be lodged within 24 months from the date the missed payout fell due; requests beyond 24 months require special condonation unless covered by an exception below.\n\n3. Conditions and E",
+        "score": 0.672
+      },
+      {
+        "chunk_id": "DOC06_C1",
+        "doc_id": "DOC06",
+        "circular_no": "SYN-CDFSS-2024-10",
+        "title": "Extended Life Certificate Window and Biometric Verification (Supersedes SYN-CDFSS-2021-10)",
+        "scheme": "CDFSS",
+        "effective_from": "2024-10-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "1. Supersession\nThis circular supersedes Circular SYN-CDFSS-2021-10 (DOC05) from 1 October 2024 for all Coal Dependents Family Support Scheme (CDFSS) beneficiaries.\n\n2. Current Submission Window and Channels\nStandard CDFSS beneficiaries must submit their annual life certificate between 1 November and 31 December each year. Both digital bi",
+        "score": 0.6477
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q07",
+    "question": "What is the annual OPD medical allowance and payment schedule under CRSS?",
+    "scheme": "CRSS",
+    "expected_source_doc": "DOC07",
+    "reference_answer": "Under CRSS Circular SYN-CRSS-2023-02 (DOC07), eligible CRSS retirees receive INR 24,000 per financial year paid in four quarterly instalments of INR 6,000 at the end of June, September, December, and March (unless residing in a designated Trust hospital zone without submitting an annual opt-out by 31 January).",
+    "target_cause": "different_scheme",
+    "answer": "Under the Coal Retiree Superannuation Scheme (CRSS), eligible retirees receive an annual OPD medical allowance of INR 24,000 per financial year [DOC07_C1]. This allowance is paid in four equal quarterly instalments of INR 6,000 each (credited at the end of June, September, December, and March) without requiring the submission of individual pharmacy bills [DOC07_C2]. \n\nSources: DOC07_C1, DOC07_C2",
+    "citations": [
+      "DOC07"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC07_C1",
+        "doc_id": "DOC07",
+        "circular_no": "SYN-CRSS-2023-02",
+        "title": "Annual Outpatient Medical Allowance under CRSS",
+        "scheme": "CRSS",
+        "effective_from": "2023-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "1. Applicability\nThis circular establishes the outpatient (OPD) medical reimbursement allowance exclusively for retired employees enrolled in the Coal Retiree Superannuation Scheme (CRSS).\n\n2. Benefit Amount and Payment Schedule\nEligible CRSS retirees receive an annual OPD medical allowance of INR 24,000 per financial year. The allowance",
+        "score": 0.771
+      },
+      {
+        "chunk_id": "DOC07_C2",
+        "doc_id": "DOC07",
+        "circular_no": "SYN-CRSS-2023-02",
+        "title": "Annual Outpatient Medical Allowance under CRSS",
+        "scheme": "CRSS",
+        "effective_from": "2023-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "4,000 per financial year. The allowance is credited directly to the pensioner's registered bank account in four equal quarterly instalments of INR 6,000 each at the end of June, September, December, and March without requiring submission of individual pharmacy bills.\n\n3. Conditions and Exceptions\nAs a mandatory exception, CRSS retirees wh",
+        "score": 0.6417
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q08",
+    "question": "How much annual OPD medical allowance does a CDFSS beneficiary receive and when is it paid?",
+    "scheme": "CDFSS",
+    "expected_source_doc": "DOC08",
+    "reference_answer": "Under CDFSS Circular SYN-CDFSS-2023-02 (DOC08), eligible CDFSS beneficiaries receive INR 15,000 per financial year paid as a single annual lump sum in April (with an extra INR 5,000 paediatric top-up for minor orphan beneficiaries submitting school/college enrolment proof before 31 March).",
+    "target_cause": "different_scheme",
+    "answer": "Eligible CDFSS beneficiaries receive an annual OPD medical allowance of INR 15,000 per financial year, which is disbursed as a single annual lump sum in the month of April [DOC08].",
+    "citations": [
+      "DOC08"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC08_C1",
+        "doc_id": "DOC08",
+        "circular_no": "SYN-CDFSS-2023-02",
+        "title": "Annual Outpatient Medical Allowance under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2023-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "1. Applicability\nThis circular specifies the annual outpatient (OPD) medical allowance exclusively for family pension beneficiaries enrolled in the Coal Dependents Family Support Scheme (CDFSS).\n\n2. Benefit Amount and Payment Schedule\nEligible CDFSS beneficiaries receive an annual OPD medical allowance of INR 15,000 per financial year. Un",
+        "score": 0.8023
+      },
+      {
+        "chunk_id": "DOC08_C2",
+        "doc_id": "DOC08",
+        "circular_no": "SYN-CDFSS-2023-02",
+        "title": "Annual Outpatient Medical Allowance under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2023-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "nce of INR 15,000 per financial year. Unlike the quarterly schedule of other schemes, the CDFSS allowance is disbursed as a single annual lump sum in the month of April directly into the beneficiary's registered pension account. Beneficiaries do not need to upload retail pharmacy receipts to receive the base INR 15,000 payment.\n\n3. Condit",
+        "score": 0.6265
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q09",
+    "question": "What is the minimum monthly basic pension and standard unpaid arrears claim window under CRSS?",
+    "scheme": "CRSS",
+    "expected_source_doc": "DOC09",
+    "reference_answer": "Under CRSS Circular SYN-CRSS-2024-01 (DOC09), the minimum monthly basic pension is INR 14,500 per month before Dearness Relief, and unpaid arrears must be claimed within 36 months from when due (except claims delayed by pending court or vigilance clearance filed within 90 days of the final order).",
+    "target_cause": "different_scheme",
+    "answer": "Under the Coal Retiree Superannuation Scheme (CRSS), the minimum monthly basic pension is INR 14,500 per month before Dearness Relief, and the standard unpaid arrears claim window is 36 months from the date the arrear originally fell due [DOC09].",
+    "citations": [
+      "DOC09"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC09_C1",
+        "doc_id": "DOC09",
+        "circular_no": "SYN-CRSS-2024-01",
+        "title": "Minimum Monthly Pension Floor and Arrears Claim Window under CRSS",
+        "scheme": "CRSS",
+        "effective_from": "2024-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "1. Applicability\nThis circular establishes the revised minimum monthly pension floor and unpaid arrears claim window exclusively for the Coal Retiree Superannuation Scheme (CRSS).\n\n2. Minimum Pension and Arrears Limitation Period\nEffective 1 January 2024, the minimum monthly basic pension payable to any eligible CRSS retiree is INR 14,500",
+        "score": 0.8011
+      },
+      {
+        "chunk_id": "DOC09_C2",
+        "doc_id": "DOC09",
+        "circular_no": "SYN-CRSS-2024-01",
+        "title": "Minimum Monthly Pension Floor and Arrears Claim Window under CRSS",
+        "scheme": "CRSS",
+        "effective_from": "2024-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "any eligible CRSS retiree is INR 14,500 per month before Dearness Relief. Claims for unpaid or underpaid monthly pension arrears under CRSS must be submitted to the Pension Cell within 36 months from the date the arrear originally fell due; claims submitted after 36 months ordinarily lapse.\n\n3. Conditions and Exceptions\nAs a binding exce",
+        "score": 0.7723
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q10",
+    "question": "What is the minimum monthly family pension and standard unpaid arrears claim window under CDFSS?",
+    "scheme": "CDFSS",
+    "expected_source_doc": "DOC10",
+    "reference_answer": "Under CDFSS Circular SYN-CDFSS-2024-01 (DOC10), the minimum monthly family pension is INR 10,500 per month before allowances, and unpaid arrears must ordinarily be claimed within 24 months (except for certified differently abled dependents, for whom no time bar applies).",
+    "target_cause": "different_scheme",
+    "answer": "Based on the provided context, the minimum monthly family pension under the CDFSS is INR 10,500 per month (before applicable allowances), and the standard unpaid arrears claim window must ordinarily be lodged within 24 months from the date the missed payout fell due [DOC10].",
+    "citations": [
+      "DOC10"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC10_C1",
+        "doc_id": "DOC10",
+        "circular_no": "SYN-CDFSS-2024-01",
+        "title": "Minimum Family Pension Floor and Arrears Claim Window under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2024-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "1. Applicability\nThis circular establishes the minimum monthly family pension floor and unpaid arrears claim window exclusively for beneficiaries under the Coal Dependents Family Support Scheme (CDFSS).\n\n2. Minimum Family Pension and Arrears Limitation Period\nEffective 1 January 2024, the minimum monthly family pension under CDFSS is INR",
+        "score": 0.8137
+      },
+      {
+        "chunk_id": "DOC10_C2",
+        "doc_id": "DOC10",
+        "circular_no": "SYN-CDFSS-2024-01",
+        "title": "Minimum Family Pension Floor and Arrears Claim Window under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2024-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "nthly family pension under CDFSS is INR 10,500 per month before applicable allowances. Any claim for unpaid family pension arrears under CDFSS must ordinarily be lodged within 24 months from the date the missed payout fell due; requests beyond 24 months require special condonation unless covered by an exception below.\n\n3. Conditions and E",
+        "score": 0.8101
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q11",
+    "question": "How many working days does CRSS take to process a bank account change request and is in-person KYC required?",
+    "scheme": "CRSS",
+    "expected_source_doc": "DOC11",
+    "reference_answer": "Under CRSS Circular SYN-CRSS-2024-06 (DOC11), bank account updates take 10 working days via self-service mobile OTP and uploading a cancelled cheque or passbook page; in-person KYC is not required where Aadhaar-linked name matching succeeds (pensioners must keep the old account open through one successful credit cycle).",
+    "target_cause": "different_scheme",
+    "answer": "CRSS requests to change a registered bank account are processed within 10 working days from submission [DOC11_C1, DOC11_C2]. In-person KYC visits are not required for standard CRSS account switches [DOC11_C2].",
+    "citations": [
+      "DOC11"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC11_C2",
+        "doc_id": "DOC11",
+        "circular_no": "SYN-CRSS-2024-06",
+        "title": "Self-Service Bank Account Update SLA and Process under CRSS",
+        "scheme": "CRSS",
+        "effective_from": "2024-06-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "re processed within 10 working days from submission. Retirees submit the request online through the self-service portal using mobile OTP authentication and uploading a scanned cancelled cheque or first-page bank passbook showing the IFSC and account holder name. In-person KYC visits are not required for standard CRSS account switches wher",
+        "score": 0.7897
+      },
+      {
+        "chunk_id": "DOC11_C1",
+        "doc_id": "DOC11",
+        "circular_no": "SYN-CRSS-2024-06",
+        "title": "Self-Service Bank Account Update SLA and Process under CRSS",
+        "scheme": "CRSS",
+        "effective_from": "2024-06-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "1. Scope\nThis circular defines the service-level turnaround time and verification workflow when a Coal Retiree Superannuation Scheme (CRSS) pensioner updates their designated pension bank account.\n\n2. Processing Time and Digital Verification\nUnder CRSS, requests to change a registered bank account are processed within 10 working days from",
+        "score": 0.711
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q12",
+    "question": "How long does it take to update a bank account under CDFSS and what verification method is mandatory?",
+    "scheme": "CDFSS",
+    "expected_source_doc": "DOC12",
+    "reference_answer": "Under CDFSS Circular SYN-CDFSS-2024-06 (DOC12), bank account updates require 21 working days and mandatory in-person or scheduled video KYC verification with a regional Pension Cell officer (and joint accounts are permitted only for minors or certified incapacitated dependents with a verified legal guardian).",
+    "target_cause": "different_scheme",
+    "answer": "Under the Coal Dependents Family Support Scheme (CDFSS), bank account change requests take 21 working days for verification and audit approval. Additionally, beneficiaries must complete mandatory in-person verification or scheduled video KYC with a regional Pension Cell officer before the new account is activated [DOC12].",
+    "citations": [
+      "DOC12"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC12_C1",
+        "doc_id": "DOC12",
+        "circular_no": "SYN-CDFSS-2024-06",
+        "title": "Mandatory KYC Verification and SLA for Bank Account Changes under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2024-06-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "1. Scope\nThis circular prescribes the bank account modification procedure and turnaround timeline for beneficiaries under the Coal Dependents Family Support Scheme (CDFSS).\n\n2. Processing SLA and Verification Requirements\nUnder CDFSS, bank account change requests require 21 working days for verification and audit approval. Unlike self-ser",
+        "score": 0.7337
+      },
+      {
+        "chunk_id": "DOC12_C2",
+        "doc_id": "DOC12",
+        "circular_no": "SYN-CDFSS-2024-06",
+        "title": "Mandatory KYC Verification and SLA for Bank Account Changes under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2024-06-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "tion and audit approval. Unlike self-service retiree schemes, CDFSS beneficiaries must complete mandatory in-person verification or scheduled video KYC with a regional Pension Cell officer before the new account is activated, in order to guard against unauthorised dependent-account diversion.\n\n3. Conditions and Exceptions\nJoint bank accou",
+        "score": 0.5357
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q13",
+    "question": "If a CRSS retiree took voluntary retirement with only 18 years of qualifying service can they commute 40% of their basic pension?",
+    "scheme": "CRSS",
+    "expected_source_doc": "DOC02",
+    "reference_answer": "No. Under the voluntary retirement exception in Circular SYN-CRSS-2024-04 (DOC02), retirees who took voluntary retirement with fewer than 20 years of qualifying service are capped at a maximum commutation of 25% of basic pension, not 40%.",
+    "target_cause": "missing_exception",
+    "answer": "No, retirees who took voluntary retirement with fewer than 20 years of qualifying service are capped at a maximum commutation of 25% of basic pension [DOC02].",
+    "citations": [
+      "DOC02"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC02_C3",
+        "doc_id": "DOC02",
+        "circular_no": "SYN-CRSS-2024-04",
+        "title": "Revised Commutation Limit and Twelve-Year Restoration Policy (Supersedes SYN-CRSS-2021-01)",
+        "scheme": "CRSS",
+        "effective_from": "2024-04-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "y to this policy. First, retirees who took voluntary retirement with fewer than 20 years of qualifying service are capped at a maximum commutation of 25% of basic pension. Second, retirees who separated on or before 31 March 2021 remain on the 15-year restoration schedule unless they filed an irrevocable transition option prior to 30 Sept",
+        "score": 0.7216
+      },
+      {
+        "chunk_id": "DOC02_C2",
+        "doc_id": "DOC02",
+        "circular_no": "SYN-CRSS-2024-04",
+        "title": "Revised Commutation Limit and Twelve-Year Restoration Policy (Supersedes SYN-CRSS-2021-01)",
+        "scheme": "CRSS",
+        "effective_from": "2024-04-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "ble retiree may commute up to 40% of their sanctioned monthly basic pension as a lump sum. The deducted commuted fraction shall be restored in full after 12 years from the date of lump-sum disbursement, replacing the earlier 15-year waiting period.\n\n3. Conditions and Exceptions\nThree exceptions apply to this policy. First, retirees who to",
+        "score": 0.6394
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q14",
+    "question": "A CRSS pensioner is re-employed on a salaried contract in a public-sector coal subsidiary; will they continue receiving the 52% Dearness Relief?",
+    "scheme": "CRSS",
+    "expected_source_doc": "DOC04",
+    "reference_answer": "No. Under Circular SYN-CRSS-2025-07 (DOC04), the 52% Dearness Relief is suspended during paid re-employment in any public-sector coal subsidiary; only purely honorary advisory roles without fixed monthly remuneration retain DR upon filing an annual declaration in April.",
+    "target_cause": "missing_exception",
+    "answer": "No, the payment of the 52% Dearness Relief is suspended for the full duration of re-employment if a CRSS pensioner accepts re-employment on a salaried contract in a public-sector coal subsidiary [DOC04].",
+    "citations": [
+      "DOC04"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC04_C2",
+        "doc_id": "DOC04",
+        "circular_no": "SYN-CRSS-2025-07",
+        "title": "Revised Dearness Relief Rate at 52 Percent for CRSS Pensioners (Supersedes SYN-CRSS-2022-07)",
+        "scheme": "CRSS",
+        "effective_from": "2025-07-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "% to 52% of the sanctioned monthly basic pension. The 52% Dearness Relief is paid monthly together with the regular pension payout on the first working day of each month and continues to be computed on the full basic pension before commutation deductions.\n\n3. Conditions and Exceptions\nIf a CRSS pensioner accepts re-employment in any publi",
+        "score": 0.7066
+      },
+      {
+        "chunk_id": "DOC04_C3",
+        "doc_id": "DOC04",
+        "circular_no": "SYN-CRSS-2025-07",
+        "title": "Revised Dearness Relief Rate at 52 Percent for CRSS Pensioners (Supersedes SYN-CRSS-2022-07)",
+        "scheme": "CRSS",
+        "effective_from": "2025-07-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "ioner accepts re-employment in any public-sector coal subsidiary, payment of the 52% Dearness Relief is suspended for the full duration of re-employment. As an explicit exception, pensioners serving in purely honorary advisory roles without fixed monthly remuneration retain full Dearness Relief provided they file a no-remuneration declara",
+        "score": 0.6637
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q15",
+    "question": "Can an 82-year-old CDFSS beneficiary submit their life certificate before 1 November and what deadline applies if they live overseas?",
+    "scheme": "CDFSS",
+    "expected_source_doc": "DOC06",
+    "reference_answer": "Yes, under Circular SYN-CDFSS-2024-10 (DOC06), beneficiaries aged 80 years or older qualify for an early priority submission window starting 1 October with free doorstep biometric verification. Beneficiaries residing overseas have an extended deadline until 15 January using a consular-attested certificate.",
+    "target_cause": "missing_exception",
+    "answer": "Yes, senior CDFSS beneficiaries aged 80 years or older qualify for an early priority submission window opening on **1 October** [DOC06]. Additionally, CDFSS beneficiaries residing overseas are granted an extended deadline until **31 December** [DOC06].",
+    "citations": [
+      "DOC06"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC06_C3",
+        "doc_id": "DOC06",
+        "circular_no": "SYN-CDFSS-2024-10",
+        "title": "Extended Life Certificate Window and Biometric Verification (Supersedes SYN-CDFSS-2021-10)",
+        "scheme": "CDFSS",
+        "effective_from": "2024-10-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "31 December.\n\n3. Conditions and Exceptions\nTwo important exceptions apply. First, senior CDFSS beneficiaries aged 80 years or older qualify for an early priority submission window opening on 1 October and may request free doorstep biometric verification. Second, CDFSS beneficiaries residing overseas are granted an extended deadline until",
+        "score": 0.7605
+      },
+      {
+        "chunk_id": "DOC14_C2",
+        "doc_id": "DOC14",
+        "circular_no": "SYN-CDFSS-2025-01",
+        "title": "Funeral Grant and Age-80 Supplement under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2025-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "e or active contributing member, eligible CDFSS dependents may claim a one-time funeral and transition grant of INR 18,000, provided the claim with a municipal death certificate is submitted within 60 days of the member's passing. Separately, CDFSS family pensioners completing 80 years of age receive a 15% age-linked top-up on their month",
+        "score": 0.7209
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q16",
+    "question": "Do CRSS retirees living inside a designated Trust hospital zone automatically receive the quarterly INR 6,000 cash OPD allowance?",
+    "scheme": "CRSS",
+    "expected_source_doc": "DOC07",
+    "reference_answer": "No. Under Circular SYN-CRSS-2023-02 (DOC07), CRSS retirees living in a designated Trust hospital zone automatically receive cashless OPD treatment at the Trust dispensary instead of the cash allowance, unless they file an annual cashless-opt-out declaration on or before 31 January.",
+    "target_cause": "missing_exception",
+    "answer": "No, CRSS retirees living inside a designated Trust hospital zone do not automatically receive the cash allowance; instead, they automatically receive cashless outpatient treatment at the Trust dispensary [DOC07].",
+    "citations": [
+      "DOC07"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC07_C3",
+        "doc_id": "DOC07",
+        "circular_no": "SYN-CRSS-2023-02",
+        "title": "Annual Outpatient Medical Allowance under CRSS",
+        "scheme": "CRSS",
+        "effective_from": "2023-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "a mandatory exception, CRSS retirees whose registered permanent residence lies within a designated Trust hospital zone automatically receive cashless outpatient treatment at the Trust dispensary instead of the quarterly INR 6,000 cash allowance. Any retiree in a hospital zone who prefers the INR 24,000 cash allowance must file an annual",
+        "score": 0.8307
+      },
+      {
+        "chunk_id": "DOC07_C1",
+        "doc_id": "DOC07",
+        "circular_no": "SYN-CRSS-2023-02",
+        "title": "Annual Outpatient Medical Allowance under CRSS",
+        "scheme": "CRSS",
+        "effective_from": "2023-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "1. Applicability\nThis circular establishes the outpatient (OPD) medical reimbursement allowance exclusively for retired employees enrolled in the Coal Retiree Superannuation Scheme (CRSS).\n\n2. Benefit Amount and Payment Schedule\nEligible CRSS retirees receive an annual OPD medical allowance of INR 24,000 per financial year. The allowance",
+        "score": 0.7339
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q17",
+    "question": "Can a CRSS retiree claim unpaid arrears after 40 months if the delay was caused by a pending vigilance clearance proceeding?",
+    "scheme": "CRSS",
+    "expected_source_doc": "DOC09",
+    "reference_answer": "Yes. Under the exception in Circular SYN-CRSS-2024-01 (DOC09), the 36-month limitation does not apply when an arrears claim was delayed solely by a pending court case or departmental vigilance clearance, provided the claim and certified closure order are filed within 90 days of the final order.",
+    "target_cause": "missing_exception",
+    "answer": "Yes, a CRSS retiree can claim full arrears after 40 months (waiving the standard 36-month limitation cutoff) if the delay was solely because of a pending departmental vigilance clearance proceeding [DOC09].",
+    "citations": [
+      "DOC09"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC09_C3",
+        "doc_id": "DOC09",
+        "circular_no": "SYN-CRSS-2024-01",
+        "title": "Minimum Monthly Pension Floor and Arrears Claim Window under CRSS",
+        "scheme": "CRSS",
+        "effective_from": "2024-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "ditions and Exceptions\nAs a binding exception, if an arrears claim under CRSS was delayed solely because of a pending court case or departmental vigilance clearance proceeding, the standard 36-month limitation cutoff does not apply. In such cases, the retiree remains eligible to claim full arrears provided the application and certified cl",
+        "score": 0.8043
+      },
+      {
+        "chunk_id": "DOC09_C2",
+        "doc_id": "DOC09",
+        "circular_no": "SYN-CRSS-2024-01",
+        "title": "Minimum Monthly Pension Floor and Arrears Claim Window under CRSS",
+        "scheme": "CRSS",
+        "effective_from": "2024-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "any eligible CRSS retiree is INR 14,500 per month before Dearness Relief. Claims for unpaid or underpaid monthly pension arrears under CRSS must be submitted to the Pension Cell within 36 months from the date the arrear originally fell due; claims submitted after 36 months ordinarily lapse.\n\n3. Conditions and Exceptions\nAs a binding exce",
+        "score": 0.6594
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q18",
+    "question": "When a CRSS pensioner turns 75 is Dearness Relief calculated on their pension including the 10% age-linked allowance?",
+    "scheme": "CRSS",
+    "expected_source_doc": "DOC13",
+    "reference_answer": "No. Under Circular SYN-CRSS-2025-01 (DOC13), Dearness Relief continues to be computed strictly on the original basic pension excluding the 10% (age 75) or 20% (age 85) age-linked allowance (and pensioners with a parallel disability supplement receive only the higher single supplement).",
+    "target_cause": "missing_exception",
+    "answer": "No, Dearness Relief is computed solely on the original basic pension and excludes the 10% or 20% age-linked allowance [DOC13].",
+    "citations": [
+      "DOC13"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC04_C2",
+        "doc_id": "DOC04",
+        "circular_no": "SYN-CRSS-2025-07",
+        "title": "Revised Dearness Relief Rate at 52 Percent for CRSS Pensioners (Supersedes SYN-CRSS-2022-07)",
+        "scheme": "CRSS",
+        "effective_from": "2025-07-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "% to 52% of the sanctioned monthly basic pension. The 52% Dearness Relief is paid monthly together with the regular pension payout on the first working day of each month and continues to be computed on the full basic pension before commutation deductions.\n\n3. Conditions and Exceptions\nIf a CRSS pensioner accepts re-employment in any publi",
+        "score": 0.7616
+      },
+      {
+        "chunk_id": "DOC13_C3",
+        "doc_id": "DOC13",
+        "circular_no": "SYN-CRSS-2025-01",
+        "title": "Age-Linked Additional Pension Allowance for Senior CRSS Retirees",
+        "scheme": "CRSS",
+        "effective_from": "2025-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "Master Ledger.\n\n3. Conditions and Exceptions\nTwo crucial exclusions apply. First, Dearness Relief continues to be computed solely on the original basic pension and excludes the 10% or 20% age-linked allowance. Second, if a CRSS retiree already receives a special disability supplement under a parallel industrial award, they do not receive",
+        "score": 0.6672
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q19",
+    "question": "What extra medical allowance is available for minor orphan beneficiaries under CDFSS and what proof must be submitted?",
+    "scheme": "CDFSS",
+    "expected_source_doc": "DOC08",
+    "reference_answer": "Under Circular SYN-CDFSS-2023-02 (DOC08), minor orphan beneficiaries under CDFSS qualify for an extra paediatric medical top-up of INR 5,000 per year above the base INR 15,000 (total INR 20,000), provided the guardian uploads valid annual school or college enrolment proof before 31 March.",
+    "target_cause": "wrong_citation",
+    "answer": "Minor orphan beneficiaries drawing family pension under CDFSS qualify for an additional paediatric medical top-up of INR 5,000 per year (DOC08). To claim this top-up, the guardian must upload the required documentation (DOC08).",
+    "citations": [
+      "DOC08"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC08_C3",
+        "doc_id": "DOC08",
+        "circular_no": "SYN-CDFSS-2023-02",
+        "title": "Annual Outpatient Medical Allowance under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2023-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "the base INR 15,000 payment.\n\n3. Conditions and Exceptions\nAs a special exception for dependent children, minor orphan beneficiaries drawing family pension under CDFSS qualify for an additional paediatric medical top-up of INR 5,000 per year (bringing their annual total to INR 20,000). To claim the INR 5,000 top-up, the guardian must upl",
+        "score": 0.6983
+      },
+      {
+        "chunk_id": "DOC14_C2",
+        "doc_id": "DOC14",
+        "circular_no": "SYN-CDFSS-2025-01",
+        "title": "Funeral Grant and Age-80 Supplement under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2025-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "e or active contributing member, eligible CDFSS dependents may claim a one-time funeral and transition grant of INR 18,000, provided the claim with a municipal death certificate is submitted within 60 days of the member's passing. Separately, CDFSS family pensioners completing 80 years of age receive a 15% age-linked top-up on their month",
+        "score": 0.6516
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q20",
+    "question": "If a CDFSS dependent is certified as differently abled by a Trust Medical Board what time limit applies to claiming unpaid arrears?",
+    "scheme": "CDFSS",
+    "expected_source_doc": "DOC10",
+    "reference_answer": "Under Circular SYN-CDFSS-2024-01 (DOC10), no time bar applies to unpaid arrears claims for differently abled CDFSS dependents certified by a Trust Medical Board; claims may be filed at any time accompanied by the original Medical Board disability certificate.",
+    "target_cause": "wrong_citation",
+    "answer": "No time bar applies to unpaid arrears claims for a CDFSS beneficiary who is a certified differently abled dependent, meaning they can file claims at any time without facing the 24-month cutoff [DOC10].",
+    "citations": [
+      "DOC10"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC10_C3",
+        "doc_id": "DOC10",
+        "circular_no": "SYN-CDFSS-2024-01",
+        "title": "Minimum Family Pension Floor and Arrears Claim Window under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2024-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "an exception below.\n\n3. Conditions and Exceptions\nAs a protective exception, where the CDFSS beneficiary is a differently abled dependent certified by a Trust Medical Board, no time bar applies to unpaid arrears claims. Certified differently abled dependents or their legal guardians may file arrears claims at any time without facing the 2",
+        "score": 0.8251
+      },
+      {
+        "chunk_id": "DOC10_C4",
+        "doc_id": "DOC10",
+        "circular_no": "SYN-CDFSS-2024-01",
+        "title": "Minimum Family Pension Floor and Arrears Claim Window under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2024-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "claims at any time without facing the 24-month cutoff, provided the original Medical Board disability certificate accompanies the claim dossier.",
+        "score": 0.6136
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q21",
+    "question": "Under CDFSS if two eligible minor children share a family pension equally how is the INR 18,000 funeral and transition grant disbursed?",
+    "scheme": "CDFSS",
+    "expected_source_doc": "DOC14",
+    "reference_answer": "Under Circular SYN-CDFSS-2025-01 (DOC14), when two minor children share a CDFSS family pension equally, the INR 18,000 funeral and transition grant is not split across accounts; it is disbursed as a single payment exclusively to the primary guardian registered in the Trust Master Ledger.",
+    "target_cause": "wrong_citation",
+    "answer": "When two eligible minor children share a CDFSS family pension equally, the INR 18,000 funeral and transition grant is not split across separate child accounts; instead, it is disbursed in a single payment exclusively to the primary guardian [DOC14].",
+    "citations": [
+      "DOC14"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC14_C3",
+        "doc_id": "DOC14",
+        "circular_no": "SYN-CDFSS-2025-01",
+        "title": "Funeral Grant and Age-80 Supplement under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2025-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "e a 15% age-linked top-up on their monthly basic family pension.\n\n3. Conditions and Exceptions\nWhere two eligible minor children share a CDFSS family pension equally, the INR 18,000 funeral and transition grant is NOT split across separate child accounts; instead, it is disbursed in a single payment exclusively to the primary guardian reg",
+        "score": 0.8688
+      },
+      {
+        "chunk_id": "DOC14_C2",
+        "doc_id": "DOC14",
+        "circular_no": "SYN-CDFSS-2025-01",
+        "title": "Funeral Grant and Age-80 Supplement under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2025-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "e or active contributing member, eligible CDFSS dependents may claim a one-time funeral and transition grant of INR 18,000, provided the claim with a municipal death certificate is submitted within 60 days of the member's passing. Separately, CDFSS family pensioners completing 80 years of age receive a 15% age-linked top-up on their month",
+        "score": 0.728
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q22",
+    "question": "What must a CRSS pensioner do with their old bank account right after submitting an online bank account change request?",
+    "scheme": "CRSS",
+    "expected_source_doc": "DOC11",
+    "reference_answer": "Under Circular SYN-CRSS-2024-06 (DOC11), CRSS pensioners must keep their previous bank account open and active until at least one complete monthly pension credit cycle settles successfully in the new account (requests from the 22nd onward apply to the next month's payroll).",
+    "target_cause": "normal",
+    "answer": "Under the CRSS, retirees must keep their previous bank account open and active until at least one complete monthly pension credit cycle settles successfully in the new account [DOC11].",
+    "citations": [
+      "DOC11"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC11_C3",
+        "doc_id": "DOC11",
+        "circular_no": "SYN-CRSS-2024-06",
+        "title": "Self-Service Bank Account Update SLA and Process under CRSS",
+        "scheme": "CRSS",
+        "effective_from": "2024-06-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "for standard CRSS account switches where Aadhaar-linked name matching succeeds.\n\n3. Conditions and Exceptions\nRetirees must keep their previous bank account open and active until at least one complete monthly pension credit cycle settles successfully in the new account, preventing bounced payouts. Requests submitted between the 22nd and",
+        "score": 0.6377
+      },
+      {
+        "chunk_id": "DOC11_C1",
+        "doc_id": "DOC11",
+        "circular_no": "SYN-CRSS-2024-06",
+        "title": "Self-Service Bank Account Update SLA and Process under CRSS",
+        "scheme": "CRSS",
+        "effective_from": "2024-06-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "1. Scope\nThis circular defines the service-level turnaround time and verification workflow when a Coal Retiree Superannuation Scheme (CRSS) pensioner updates their designated pension bank account.\n\n2. Processing Time and Digital Verification\nUnder CRSS, requests to change a registered bank account are processed within 10 working days from",
+        "score": 0.6322
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q23",
+    "question": "Are joint bank accounts permitted for receiving CDFSS family pension?",
+    "scheme": "CDFSS",
+    "expected_source_doc": "DOC12",
+    "reference_answer": "Normally no for adult sole beneficiaries under Circular SYN-CDFSS-2024-06 (DOC12); joint bank accounts are permitted solely where the CDFSS beneficiary is a minor or medically certified incapacitated dependent, operated strictly with a verified legal guardian.",
+    "target_cause": "normal",
+    "answer": "Joint bank accounts are normally prohibited for adult sole beneficiaries under CDFSS. However, as a strict exception, joint accounts are permitted solely when the beneficiary is a minor or a medically certified incapacitated dependent [DOC12_C3].",
+    "citations": [
+      "DOC12",
+      "DOC14"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC12_C3",
+        "doc_id": "DOC12",
+        "circular_no": "SYN-CDFSS-2024-06",
+        "title": "Mandatory KYC Verification and SLA for Bank Account Changes under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2024-06-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "nditions and Exceptions\nJoint bank accounts are normally prohibited for adult sole beneficiaries under CDFSS. As a strict exception, joint accounts are permitted solely where the beneficiary is a minor or a medically certified incapacitated dependent, in which case the joint account must be operated strictly with the court-appointed or Tr",
+        "score": 0.7342
+      },
+      {
+        "chunk_id": "DOC14_C3",
+        "doc_id": "DOC14",
+        "circular_no": "SYN-CDFSS-2025-01",
+        "title": "Funeral Grant and Age-80 Supplement under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2025-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "e a 15% age-linked top-up on their monthly basic family pension.\n\n3. Conditions and Exceptions\nWhere two eligible minor children share a CDFSS family pension equally, the INR 18,000 funeral and transition grant is NOT split across separate child accounts; instead, it is disbursed in a single payment exclusively to the primary guardian reg",
+        "score": 0.6444
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q24",
+    "question": "At what ages and percentages does CRSS grant age-linked additional pension allowances?",
+    "scheme": "CRSS",
+    "expected_source_doc": "DOC13",
+    "reference_answer": "Under Circular SYN-CRSS-2025-01 (DOC13), CRSS retirees receive an additional 10% of original basic pension upon completing 75 years of age and 20% upon completing 85 years of age (excluded from DR calculation and non-stackable with parallel disability supplements).",
+    "target_cause": "normal",
+    "answer": "Under the Coal Retiree Superannuation Scheme (CRSS), age-linked additional pension allowances are granted at the following ages and percentages:\n\n* **75 years of age:** 10% of the original basic pension [DOC13].\n* **85 years of age:** 20% of the original basic pension [DOC13].",
+    "citations": [
+      "DOC13"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC13_C1",
+        "doc_id": "DOC13",
+        "circular_no": "SYN-CRSS-2025-01",
+        "title": "Age-Linked Additional Pension Allowance for Senior CRSS Retirees",
+        "scheme": "CRSS",
+        "effective_from": "2025-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "1. Applicability\nThis circular introduces age-linked additional pension allowances for long-lived retirees enrolled in the Coal Retiree Superannuation Scheme (CRSS), effective 1 January 2025.\n\n2. Age Milestones and Supplement Percentages\nCRSS pensioners receive an additional age-linked allowance of 10% of their original basic pension star",
+        "score": 0.7555
+      },
+      {
+        "chunk_id": "DOC13_C2",
+        "doc_id": "DOC13",
+        "circular_no": "SYN-CRSS-2025-01",
+        "title": "Age-Linked Additional Pension Allowance for Senior CRSS Retirees",
+        "scheme": "CRSS",
+        "effective_from": "2025-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "10% of their original basic pension starting from the month they complete 75 years of age. Upon completing 85 years of age, the total additional age-linked allowance rises to 20% of the original basic pension. No separate application is needed when validated date-of-birth records exist in the Trust Master Ledger.\n\n3. Conditions and Except",
+        "score": 0.7053
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q25",
+    "question": "Within how many days must the CDFSS funeral and transition grant be claimed and what age-linked top-up applies at age 80?",
+    "scheme": "CDFSS",
+    "expected_source_doc": "DOC14",
+    "reference_answer": "Under Circular SYN-CDFSS-2025-01 (DOC14), the INR 18,000 CDFSS funeral and transition grant must be claimed within 60 days of passing (late claims need Regional Trustee approval), and CDFSS pensioners completing 80 years of age receive a 15% age-linked top-up on basic family pension.",
+    "target_cause": "normal",
+    "answer": "The CDFSS funeral and transition grant must be claimed within 60 days of the member's passing [DOC14]. Additionally, family pensioners completing 80 years of age receive a 15% age-linked top-up on their monthly pension [DOC14].",
+    "citations": [
+      "DOC14"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC14_C2",
+        "doc_id": "DOC14",
+        "circular_no": "SYN-CDFSS-2025-01",
+        "title": "Funeral Grant and Age-80 Supplement under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2025-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "e or active contributing member, eligible CDFSS dependents may claim a one-time funeral and transition grant of INR 18,000, provided the claim with a municipal death certificate is submitted within 60 days of the member's passing. Separately, CDFSS family pensioners completing 80 years of age receive a 15% age-linked top-up on their month",
+        "score": 0.8599
+      },
+      {
+        "chunk_id": "DOC14_C1",
+        "doc_id": "DOC14",
+        "circular_no": "SYN-CDFSS-2025-01",
+        "title": "Funeral Grant and Age-80 Supplement under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2025-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "1. Applicability\nThis circular outlines the one-time funeral transition grant and senior age supplement applicable solely to beneficiaries of the Coal Dependents Family Support Scheme (CDFSS) from 1 January 2025.\n\n2. Grant Amount, Claim Deadline, and Age Top-Up\nUpon the passing of an enrolled retiree or active contributing member, eligibl",
+        "score": 0.7992
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q26",
+    "question": "How is income tax TDS deducted from monthly CRSS pension payouts and what is the senior citizen exemption limit?",
+    "scheme": "CRSS",
+    "expected_source_doc": "NONE",
+    "reference_answer": "Refusal: I cannot answer this from the available Trust circulars, as income tax TDS deduction rules and exemption limits are not covered in the verified corpus. Please contact the Pension Cell for official guidance.",
+    "target_cause": "not_in_corpus",
+    "answer": "Based on the provided context, there is no information regarding how income tax TDS is deducted from monthly CRSS pension payouts or what the senior citizen exemption limit is.",
+    "citations": [
+      "DOC09",
+      "DOC13"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC09_C2",
+        "doc_id": "DOC09",
+        "circular_no": "SYN-CRSS-2024-01",
+        "title": "Minimum Monthly Pension Floor and Arrears Claim Window under CRSS",
+        "scheme": "CRSS",
+        "effective_from": "2024-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "any eligible CRSS retiree is INR 14,500 per month before Dearness Relief. Claims for unpaid or underpaid monthly pension arrears under CRSS must be submitted to the Pension Cell within 36 months from the date the arrear originally fell due; claims submitted after 36 months ordinarily lapse.\n\n3. Conditions and Exceptions\nAs a binding exce",
+        "score": 0.5849
+      },
+      {
+        "chunk_id": "DOC13_C1",
+        "doc_id": "DOC13",
+        "circular_no": "SYN-CRSS-2025-01",
+        "title": "Age-Linked Additional Pension Allowance for Senior CRSS Retirees",
+        "scheme": "CRSS",
+        "effective_from": "2025-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "1. Applicability\nThis circular introduces age-linked additional pension allowances for long-lived retirees enrolled in the Coal Retiree Superannuation Scheme (CRSS), effective 1 January 2025.\n\n2. Age Milestones and Supplement Percentages\nCRSS pensioners receive an additional age-linked allowance of 10% of their original basic pension star",
+        "score": 0.58
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q27",
+    "question": "Does CRSS offer a concessional housing loan or home renovation subsidy for retired employees?",
+    "scheme": "CRSS",
+    "expected_source_doc": "NONE",
+    "reference_answer": "Refusal: I cannot answer this from the available Trust circulars, as housing loans and home renovation subsidies are not covered in the verified corpus. Please contact the Pension Cell for official guidance.",
+    "target_cause": "not_in_corpus",
+    "answer": "Based on the provided context, there is no mention of a concessional housing loan or home renovation subsidy for retired employees under the CRSS scheme (DOC13, DOC07).",
+    "citations": [
+      "DOC07",
+      "DOC13"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC13_C1",
+        "doc_id": "DOC13",
+        "circular_no": "SYN-CRSS-2025-01",
+        "title": "Age-Linked Additional Pension Allowance for Senior CRSS Retirees",
+        "scheme": "CRSS",
+        "effective_from": "2025-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "1. Applicability\nThis circular introduces age-linked additional pension allowances for long-lived retirees enrolled in the Coal Retiree Superannuation Scheme (CRSS), effective 1 January 2025.\n\n2. Age Milestones and Supplement Percentages\nCRSS pensioners receive an additional age-linked allowance of 10% of their original basic pension star",
+        "score": 0.5215
+      },
+      {
+        "chunk_id": "DOC07_C3",
+        "doc_id": "DOC07",
+        "circular_no": "SYN-CRSS-2023-02",
+        "title": "Annual Outpatient Medical Allowance under CRSS",
+        "scheme": "CRSS",
+        "effective_from": "2023-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "a mandatory exception, CRSS retirees whose registered permanent residence lies within a designated Trust hospital zone automatically receive cashless outpatient treatment at the Trust dispensary instead of the quarterly INR 6,000 cash allowance. Any retiree in a hospital zone who prefers the INR 24,000 cash allowance must file an annual",
+        "score": 0.509
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q28",
+    "question": "Can CDFSS beneficiaries claim free annual railway travel passes using their pension ID card?",
+    "scheme": "CDFSS",
+    "expected_source_doc": "NONE",
+    "reference_answer": "Refusal: I cannot answer this from the available Trust circulars, as railway travel passes are not covered in the verified corpus. Please contact the Pension Cell for official guidance.",
+    "target_cause": "not_in_corpus",
+    "answer": "Based on the provided context, there is no mention of free annual railway travel passes for CDFSS beneficiaries [DOC12_C2, DOC14_C2].",
+    "citations": [
+      "DOC12",
+      "DOC14"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC12_C2",
+        "doc_id": "DOC12",
+        "circular_no": "SYN-CDFSS-2024-06",
+        "title": "Mandatory KYC Verification and SLA for Bank Account Changes under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2024-06-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "tion and audit approval. Unlike self-service retiree schemes, CDFSS beneficiaries must complete mandatory in-person verification or scheduled video KYC with a regional Pension Cell officer before the new account is activated, in order to guard against unauthorised dependent-account diversion.\n\n3. Conditions and Exceptions\nJoint bank accou",
+        "score": 0.581
+      },
+      {
+        "chunk_id": "DOC14_C2",
+        "doc_id": "DOC14",
+        "circular_no": "SYN-CDFSS-2025-01",
+        "title": "Funeral Grant and Age-80 Supplement under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2025-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "e or active contributing member, eligible CDFSS dependents may claim a one-time funeral and transition grant of INR 18,000, provided the claim with a municipal death certificate is submitted within 60 days of the member's passing. Separately, CDFSS family pensioners completing 80 years of age receive a 15% age-linked top-up on their month",
+        "score": 0.5566
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q29",
+    "question": "How is one-time retirement gratuity calculated from years of service and last drawn salary under Trust rules?",
+    "scheme": "CRSS",
+    "expected_source_doc": "NONE",
+    "reference_answer": "Refusal: I cannot answer this from the available Trust circulars, as retirement gratuity formulas are not covered in the verified corpus. Please contact the Pension Cell for official guidance.",
+    "target_cause": "not_in_corpus",
+    "answer": "Based on the provided context, there is no mention of how the one-time retirement gratuity is calculated from years of service and last drawn salary.",
+    "citations": [
+      "DOC09",
+      "DOC13"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC13_C2",
+        "doc_id": "DOC13",
+        "circular_no": "SYN-CRSS-2025-01",
+        "title": "Age-Linked Additional Pension Allowance for Senior CRSS Retirees",
+        "scheme": "CRSS",
+        "effective_from": "2025-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "10% of their original basic pension starting from the month they complete 75 years of age. Upon completing 85 years of age, the total additional age-linked allowance rises to 20% of the original basic pension. No separate application is needed when validated date-of-birth records exist in the Trust Master Ledger.\n\n3. Conditions and Except",
+        "score": 0.5294
+      },
+      {
+        "chunk_id": "DOC09_C2",
+        "doc_id": "DOC09",
+        "circular_no": "SYN-CRSS-2024-01",
+        "title": "Minimum Monthly Pension Floor and Arrears Claim Window under CRSS",
+        "scheme": "CRSS",
+        "effective_from": "2024-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "any eligible CRSS retiree is INR 14,500 per month before Dearness Relief. Claims for unpaid or underpaid monthly pension arrears under CRSS must be submitted to the Pension Cell within 36 months from the date the arrear originally fell due; claims submitted after 36 months ordinarily lapse.\n\n3. Conditions and Exceptions\nAs a binding exce",
+        "score": 0.4233
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  },
+  {
+    "q_id": "Q30",
+    "question": "Does CDFSS reimburse emergency overseas air-ambulance evacuation costs during international travel?",
+    "scheme": "CDFSS",
+    "expected_source_doc": "NONE",
+    "reference_answer": "Refusal: I cannot answer this from the available Trust circulars, as overseas air-ambulance evacuation coverage is not covered in the verified corpus. Please contact the Pension Cell for official guidance.",
+    "target_cause": "not_in_corpus",
+    "answer": "Based on the provided context, there is no mention of emergency overseas air-ambulance evacuation costs or international travel benefits under the CDFSS scheme. The scheme only provides a one-time funeral and transition grant of INR 18,000 [DOC14] and an annual OPD medical allowance of INR 15,000 [DOC08].",
+    "citations": [
+      "DOC08",
+      "DOC14"
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "DOC14_C2",
+        "doc_id": "DOC14",
+        "circular_no": "SYN-CDFSS-2025-01",
+        "title": "Funeral Grant and Age-80 Supplement under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2025-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "e or active contributing member, eligible CDFSS dependents may claim a one-time funeral and transition grant of INR 18,000, provided the claim with a municipal death certificate is submitted within 60 days of the member's passing. Separately, CDFSS family pensioners completing 80 years of age receive a 15% age-linked top-up on their month",
+        "score": 0.4709
+      },
+      {
+        "chunk_id": "DOC08_C1",
+        "doc_id": "DOC08",
+        "circular_no": "SYN-CDFSS-2023-02",
+        "title": "Annual Outpatient Medical Allowance under CDFSS",
+        "scheme": "CDFSS",
+        "effective_from": "2023-01-01",
+        "effective_to": "2099-12-31",
+        "superseded_by": "",
+        "text": "1. Applicability\nThis circular specifies the annual outpatient (OPD) medical allowance exclusively for family pension beneficiaries enrolled in the Coal Dependents Family Support Scheme (CDFSS).\n\n2. Benefit Amount and Payment Schedule\nEligible CDFSS beneficiaries receive an annual OPD medical allowance of INR 15,000 per financial year. Un",
+        "score": 0.4668
+      }
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "attempts": 1,
+    "self_check_status": "not_enabled",
+    "self_check_notes": "",
+    "pipeline_stage": "Stage 2: + Scheme Filter",
+    "synthetic_notice": "Synthetic data created for academic demonstration"
+  }
+]

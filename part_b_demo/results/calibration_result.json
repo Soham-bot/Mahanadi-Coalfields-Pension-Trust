@@ -1,0 +1,92 @@
+{
+  "n_calibrated": 10,
+  "q_ids": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q19"
+  ],
+  "faithfulness_agreement_pct": 90.0,
+  "faithfulness_cohens_kappa": 0.0,
+  "correctness_agreement_pct": 100.0,
+  "correctness_cohens_kappa": 1.0,
+  "details": [
+    {
+      "q_id": "Q01",
+      "human_faithful": true,
+      "judge_faithful": true,
+      "human_correct": false,
+      "judge_correct": false
+    },
+    {
+      "q_id": "Q02",
+      "human_faithful": true,
+      "judge_faithful": true,
+      "human_correct": false,
+      "judge_correct": false
+    },
+    {
+      "q_id": "Q03",
+      "human_faithful": true,
+      "judge_faithful": true,
+      "human_correct": false,
+      "judge_correct": false
+    },
+    {
+      "q_id": "Q04",
+      "human_faithful": true,
+      "judge_faithful": true,
+      "human_correct": false,
+      "judge_correct": false
+    },
+    {
+      "q_id": "Q05",
+      "human_faithful": true,
+      "judge_faithful": true,
+      "human_correct": false,
+      "judge_correct": false
+    },
+    {
+      "q_id": "Q06",
+      "human_faithful": true,
+      "judge_faithful": true,
+      "human_correct": false,
+      "judge_correct": false
+    },
+    {
+      "q_id": "Q07",
+      "human_faithful": true,
+      "judge_faithful": true,
+      "human_correct": false,
+      "judge_correct": false
+    },
+    {
+      "q_id": "Q08",
+      "human_faithful": true,
+      "judge_faithful": true,
+      "human_correct": false,
+      "judge_correct": false
+    },
+    {
+      "q_id": "Q09",
+      "human_faithful": true,
+      "judge_faithful": true,
+      "human_correct": false,
+      "judge_correct": false
+    },
+    {
+      "q_id": "Q19",
+      "human_faithful": true,
+      "judge_faithful": false,
+      "human_correct": false,
+      "judge_correct": false
+    }
+  ],
+  "synthetic_notice": "Synthetic data created for academic demonstration"
+}

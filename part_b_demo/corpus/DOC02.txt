@@ -1,0 +1,20 @@
+Synthetic data created for academic demonstration (Case Study 120 - Part B).
+All schemes, circular numbers, dates, amounts, and rules below are fictional.
+
+Document ID: DOC02
+Circular No: SYN-CRSS-2024-04
+Title: Revised Commutation Limit and Twelve-Year Restoration Policy (Supersedes SYN-CRSS-2021-01)
+Scheme: Coal Retiree Superannuation Scheme (CRSS)
+Issue Date: 2024-03-20
+Effective From: 2024-04-01
+Effective To: 2099-12-31
+Superseded By: NONE
+
+1. Supersession and Effective Date
+This circular supersedes Circular SYN-CRSS-2021-01 (DOC01) with effect from 1 April 2024 and establishes revised commutation limits under the Coal Retiree Superannuation Scheme (CRSS).
+
+2. Revised Commutation Limit and Restoration
+Under current CRSS rules, an eligible retiree may commute up to 40% of their sanctioned monthly basic pension as a lump sum. The deducted commuted fraction shall be restored in full after 12 years from the date of lump-sum disbursement, replacing the earlier 15-year waiting period.
+
+3. Conditions and Exceptions
+Three exceptions apply to this policy. First, retirees who took voluntary retirement with fewer than 20 years of qualifying service are capped at a maximum commutation of 25% of basic pension. Second, retirees who separated on or before 31 March 2021 remain on the 15-year restoration schedule unless they filed an irrevocable transition option prior to 30 September 2024. Third, medically boarded-out retirees remain ineligible for commutation without clearance from the Trust Medical Panel.

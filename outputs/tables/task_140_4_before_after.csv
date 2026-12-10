@@ -1,0 +1,6 @@
+metric,baseline_stage0,after_filters_stage1,final_stage2,change_pp
+Faithfulness rate,80.00%,80.00%,90.00%,+10.00 pp
+Correctness rate,73.25%,82.25%,82.25%,+9.00 pp
+P(Correct | Faithful),81.88%,93.13%,87.08%,+5.21 pp
+P(Correct | Unfaithful),38.75%,38.75%,38.75%,0.00 pp
+Agreement rate,77.75%,86.75%,84.50%,+6.75 pp

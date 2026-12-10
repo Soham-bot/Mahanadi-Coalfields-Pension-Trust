@@ -1,0 +1,2 @@
+Synthetic data created for academic demonstration.
+All documents (DOC01-DOC14), schemes (CRSS, CDFSS), circular numbers, effective dates, rules, and amounts in this directory are fictional and created strictly for Case Study 120 Part B demonstration.

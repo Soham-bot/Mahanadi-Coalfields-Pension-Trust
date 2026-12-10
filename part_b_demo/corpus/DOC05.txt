@@ -1,0 +1,20 @@
+Synthetic data created for academic demonstration (Case Study 120 - Part B).
+All schemes, circular numbers, dates, amounts, and rules below are fictional.
+
+Document ID: DOC05
+Circular No: SYN-CDFSS-2021-10
+Title: Annual Physical Life Certificate Submission Procedure (2021 Policy)
+Scheme: Coal Dependents Family Support Scheme (CDFSS)
+Issue Date: 2021-09-18
+Effective From: 2021-10-01
+Effective To: 2024-09-30
+Superseded By: DOC06
+
+1. Scope
+This circular defines the annual life verification procedure for beneficiaries receiving monthly support under the Coal Dependents Family Support Scheme (CDFSS).
+
+2. Submission Window and Mode
+All CDFSS beneficiaries must submit a signed physical life certificate in person at their zonal pension counter between 1 October and 30 November each year. Digital or online biometric submissions are not accepted under this circular. If a beneficiary fails to submit the physical certificate by 30 November, monthly family pension disbursement is frozen starting with the December payout cycle until manual verification is completed.
+
+3. Conditions and Exceptions
+Hospitalised beneficiaries unable to visit a zonal counter may submit a certificate signed by a registered government medical officer before 30 November, accompanied by admission records. No post-deadline grace window applies to December disbursement once the November cutoff passes.

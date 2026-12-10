@@ -1,0 +1,20 @@
+Synthetic data created for academic demonstration (Case Study 120 - Part B).
+All schemes, circular numbers, dates, amounts, and rules below are fictional.
+
+Document ID: DOC11
+Circular No: SYN-CRSS-2024-06
+Title: Self-Service Bank Account Update SLA and Process under CRSS
+Scheme: Coal Retiree Superannuation Scheme (CRSS)
+Issue Date: 2024-05-24
+Effective From: 2024-06-01
+Effective To: 2099-12-31
+Superseded By: NONE
+
+1. Scope
+This circular defines the service-level turnaround time and verification workflow when a Coal Retiree Superannuation Scheme (CRSS) pensioner updates their designated pension bank account.
+
+2. Processing Time and Digital Verification
+Under CRSS, requests to change a registered bank account are processed within 10 working days from submission. Retirees submit the request online through the self-service portal using mobile OTP authentication and uploading a scanned cancelled cheque or first-page bank passbook showing the IFSC and account holder name. In-person KYC visits are not required for standard CRSS account switches where Aadhaar-linked name matching succeeds.
+
+3. Conditions and Exceptions
+Retirees must keep their previous bank account open and active until at least one complete monthly pension credit cycle settles successfully in the new account, preventing bounced payouts. Requests submitted between the 22nd and end of the month take effect from the following month's payroll cycle.

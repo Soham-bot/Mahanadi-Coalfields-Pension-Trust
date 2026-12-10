@@ -1,0 +1,30 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Vector stores, model caches, and runtime artifacts
+.chroma/
+chroma_db/
+faiss_index/
+.cache/
+*.db
+*.sqlite3
+.DS_Store
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*~

@@ -1,0 +1,20 @@
+Synthetic data created for academic demonstration (Case Study 120 - Part B).
+All schemes, circular numbers, dates, amounts, and rules below are fictional.
+
+Document ID: DOC14
+Circular No: SYN-CDFSS-2025-01
+Title: Funeral Grant and Age-80 Supplement under CDFSS
+Scheme: Coal Dependents Family Support Scheme (CDFSS)
+Issue Date: 2024-12-15
+Effective From: 2025-01-01
+Effective To: 2099-12-31
+Superseded By: NONE
+
+1. Applicability
+This circular outlines the one-time funeral transition grant and senior age supplement applicable solely to beneficiaries of the Coal Dependents Family Support Scheme (CDFSS) from 1 January 2025.
+
+2. Grant Amount, Claim Deadline, and Age Top-Up
+Upon the passing of an enrolled retiree or active contributing member, eligible CDFSS dependents may claim a one-time funeral and transition grant of INR 18,000, provided the claim with a municipal death certificate is submitted within 60 days of the member's passing. Separately, CDFSS family pensioners completing 80 years of age receive a 15% age-linked top-up on their monthly basic family pension.
+
+3. Conditions and Exceptions
+Where two eligible minor children share a CDFSS family pension equally, the INR 18,000 funeral and transition grant is NOT split across separate child accounts; instead, it is disbursed in a single payment exclusively to the primary guardian registered in the Trust Master Ledger. Claims filed past 60 days require Regional Trustee approval.

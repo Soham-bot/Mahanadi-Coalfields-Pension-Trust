@@ -1,0 +1,20 @@
+Synthetic data created for academic demonstration (Case Study 120 - Part B).
+All schemes, circular numbers, dates, amounts, and rules below are fictional.
+
+Document ID: DOC13
+Circular No: SYN-CRSS-2025-01
+Title: Age-Linked Additional Pension Allowance for Senior CRSS Retirees
+Scheme: Coal Retiree Superannuation Scheme (CRSS)
+Issue Date: 2024-12-15
+Effective From: 2025-01-01
+Effective To: 2099-12-31
+Superseded By: NONE
+
+1. Applicability
+This circular introduces age-linked additional pension allowances for long-lived retirees enrolled in the Coal Retiree Superannuation Scheme (CRSS), effective 1 January 2025.
+
+2. Age Milestones and Supplement Percentages
+CRSS pensioners receive an additional age-linked allowance of 10% of their original basic pension starting from the month they complete 75 years of age. Upon completing 85 years of age, the total additional age-linked allowance rises to 20% of the original basic pension. No separate application is needed when validated date-of-birth records exist in the Trust Master Ledger.
+
+3. Conditions and Exceptions
+Two crucial exclusions apply. First, Dearness Relief continues to be computed solely on the original basic pension and excludes the 10% or 20% age-linked allowance. Second, if a CRSS retiree already receives a special disability supplement under a parallel industrial award, they do not receive both supplements; the system automatically pays only whichever single supplement is higher.

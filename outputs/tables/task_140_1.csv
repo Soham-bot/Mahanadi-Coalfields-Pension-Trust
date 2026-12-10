@@ -1,0 +1,10 @@
+category,metric,formula,substitution,fraction,simplified_fraction,decimal_4dp,percentage_2dp,value_2dp
+Required (140.1a),Faithfulness rate,Faithful / Total,(262 + 58) / 400 = 320 / 400,320/400,4/5,0.8000,80.00%,80.00%
+Required (140.1a),Correctness rate,Correct / Total,(262 + 31) / 400 = 293 / 400,293/400,293/400,0.7325,73.25%,73.25%
+Required (140.1b),P(Correct | Faithful),(Faithful & Correct) / Faithful,262 / 320,262/320,131/160,0.8188,81.88%,81.88%
+Required (140.1b),P(Correct | Unfaithful),(Unfaithful & Correct) / Unfaithful,31 / 80,31/80,31/80,0.3875,38.75%,38.75%
+Supplementary,Agreement rate,((F & C) + (U & I)) / Total,(262 + 49) / 400 = 311 / 400,311/400,311/400,0.7775,77.75%,77.75%
+Supplementary,Disagreement rate,((F & I) + (U & C)) / Total,(58 + 31) / 400 = 89 / 400,89/400,89/400,0.2225,22.25%,22.25%
+Supplementary,P(Faithful | Correct),(Faithful & Correct) / Correct,262 / 293,262/293,262/293,0.8942,89.42%,89.42%
+Supplementary,P(Faithful | Incorrect),(Faithful & Incorrect) / Incorrect,58 / 107,58/107,58/107,0.5421,54.21%,54.21%
+Supplementary,Ratio P(C|F) / P(C|U),P(Correct | Faithful) / P(Correct | Unfaithful),(262/320) / (31/80),131/62,131/62,2.1129,N/A (ratio),2.11

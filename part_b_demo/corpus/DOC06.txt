@@ -1,0 +1,20 @@
+Synthetic data created for academic demonstration (Case Study 120 - Part B).
+All schemes, circular numbers, dates, amounts, and rules below are fictional.
+
+Document ID: DOC06
+Circular No: SYN-CDFSS-2024-10
+Title: Extended Life Certificate Window and Biometric Verification (Supersedes SYN-CDFSS-2021-10)
+Scheme: Coal Dependents Family Support Scheme (CDFSS)
+Issue Date: 2024-09-20
+Effective From: 2024-10-01
+Effective To: 2099-12-31
+Superseded By: NONE
+
+1. Supersession
+This circular supersedes Circular SYN-CDFSS-2021-10 (DOC05) from 1 October 2024 for all Coal Dependents Family Support Scheme (CDFSS) beneficiaries.
+
+2. Current Submission Window and Channels
+Standard CDFSS beneficiaries must submit their annual life certificate between 1 November and 31 December each year. Both digital biometric verification through the Trust portal and branch-attested paper forms are accepted. Because the deadline runs to 31 December, missing 30 November no longer freezes December pension; payouts pause only from January if verification remains pending after 31 December.
+
+3. Conditions and Exceptions
+Two important exceptions apply. First, senior CDFSS beneficiaries aged 80 years or older qualify for an early priority submission window opening on 1 October and may request free doorstep biometric verification. Second, CDFSS beneficiaries residing overseas are granted an extended deadline until 15 January provided they upload a consular-attested life certificate verified by an Indian mission abroad.

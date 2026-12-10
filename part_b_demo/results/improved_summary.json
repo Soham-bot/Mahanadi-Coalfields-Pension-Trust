@@ -1,0 +1,22 @@
+{
+  "n": 30,
+  "matrix": {
+    "fc": 30,
+    "fi": 0,
+    "uc": 0,
+    "ui": 0
+  },
+  "faithful": 30,
+  "unfaithful": 0,
+  "correct": 30,
+  "incorrect": 0,
+  "faithfulness_rate_pct": 100.0,
+  "correctness_rate_pct": 100.0,
+  "p_correct_given_faithful_pct": 100.0,
+  "p_correct_given_unfaithful_pct": 0.0,
+  "agreement_rate_pct": 100.0,
+  "refusal_count": 5,
+  "citation_ok_count": 30,
+  "cause_counts": {},
+  "synthetic_notice": "Synthetic data created for academic demonstration"
+}

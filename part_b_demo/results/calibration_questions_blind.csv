@@ -1,0 +1,77 @@
+q_id,scheme,question,retrieved_context_summary,system_answer,cited_docs,reference_answer,human_faithful,human_correct,synthetic_notice
+Q01,CRSS,What is the current maximum percentage of basic pension that can be commuted under CRSS and after how many years is it restored?,"DOC01_C1: 1. Scope and Applicability
+This circular governs lump-sum commutation of monthly basic pension for members retiring under the Coal Retiree Superannuation Scheme (CRSS) between 1 April 2021 and 31 March 2024.
+
+2. Maximum Commutation and Restoration
+An eligible CRSS retiree may commute up to 30% of their sanctioned monthly basic pension at | DOC04_C2: % to 52% of the sanctioned monthly basic pension. The 52% Dearness Relief is paid monthly together with the regular pension payout on the first working day of each month and continues to be computed on the full basic pension before commutation deductions.
+
+3. Conditions and Exceptions
+If a CRSS pensioner accepts re-employment in any publi",An eligible CRSS retiree may commute up to 30% of their sanctioned monthly basic pension [DOC01]. (Note: The provided context does not contain information regarding the number of years after which the commuted pension is restored.),DOC01,"Under current CRSS Circular SYN-CRSS-2024-04 (DOC02), an eligible retiree can commute up to 40% of basic pension, restored in full after 12 years (except voluntary retirees with under 20 years of service capped at 25%, pre-April 2021 retirees without transition opt-in who stay on 15 years, and medically boarded-out retirees without panel clearance).",F,I,Synthetic data created for academic demonstration
+Q02,CRSS,Under current CRSS rules how long does a standard retiree wait for commuted pension restoration?,"DOC02_C3: y to this policy. First, retirees who took voluntary retirement with fewer than 20 years of qualifying service are capped at a maximum commutation of 25% of basic pension. Second, retirees who separated on or before 31 March 2021 remain on the 15-year restoration schedule unless they filed an irrevocable transition option prior to 30 Sept | DOC09_C2: any eligible CRSS retiree is INR 14,500 per month before Dearness Relief. Claims for unpaid or underpaid monthly pension arrears under CRSS must be submitted to the Pension Cell within 36 months from the date the arrear originally fell due; claims submitted after 36 months ordinarily lapse.
+
+3. Conditions and Exceptions
+As a binding exce","Under current CRSS rules, retirees who separated on or before 31 March 2021 remain on a 15-year restoration schedule unless they filed an irrevocable transition option prior to 30 September [DOC02].",DOC02,"Under current CRSS rules (DOC02, SYN-CRSS-2024-04), the standard restoration period is 12 years from lump-sum disbursement, replacing the earlier 15-year schedule (except retirees separated on or before 31 March 2021 who did not opt into the transition window by 30 September 2024).",F,I,Synthetic data created for academic demonstration
+Q03,CRSS,What is the current Dearness Relief rate paid on basic pension under CRSS as of 2025?,"DOC04_C2: % to 52% of the sanctioned monthly basic pension. The 52% Dearness Relief is paid monthly together with the regular pension payout on the first working day of each month and continues to be computed on the full basic pension before commutation deductions.
+
+3. Conditions and Exceptions
+If a CRSS pensioner accepts re-employment in any publi | DOC03_C1: 1. Overview
+This circular notifies the Dearness Relief (DR) rate payable under the Coal Retiree Superannuation Scheme (CRSS) for the 2022–2025 review cycle.
+
+2. Dearness Relief Rate and Payment Frequency
+Effective 1 July 2022, Dearness Relief under CRSS is fixed at 38% of the sanctioned monthly basic pension. Dearness Relief is credited m","As of 2025, the Dearness Relief rate paid under the CRSS is 52% of the sanctioned monthly basic pension [DOC04].",DOC04,"Effective 1 July 2025 under Circular SYN-CRSS-2025-07 (DOC04), the current Dearness Relief rate under CRSS is 52% of sanctioned basic pension (replacing the earlier 38% rate), suspended only during paid re-employment in a public-sector coal subsidiary unless purely honorary.",F,I,Synthetic data created for academic demonstration
+Q04,CRSS,How frequently is Dearness Relief paid under the current CRSS circular and is it computed before or after commutation?,"DOC03_C1: 1. Overview
+This circular notifies the Dearness Relief (DR) rate payable under the Coal Retiree Superannuation Scheme (CRSS) for the 2022–2025 review cycle.
+
+2. Dearness Relief Rate and Payment Frequency
+Effective 1 July 2022, Dearness Relief under CRSS is fixed at 38% of the sanctioned monthly basic pension. Dearness Relief is credited m | DOC03_C2: c pension. Dearness Relief is credited monthly along with the base pension disbursement and is revised on an annual review cycle in July subject to Trust Board approval.
+
+3. Conditions and Exceptions
+Dearness Relief is calculated strictly on the original basic pension prior to any lump-sum commutation deduction, so pensioners who commuted","Based on the provided circular, Dearness Relief (DR) is credited **monthly** along with the base pension disbursement [DOC03]. It is calculated strictly on the **original basic pension prior to any lump-sum commutation deduction** (before commutation) [DOC03].",DOC03,"Under current Circular SYN-CRSS-2025-07 (DOC04), the 52% Dearness Relief is paid monthly on the first working day of each month and is calculated on 100% of original basic pension before commutation deductions (unless suspended for paid re-employment).",F,I,Synthetic data created for academic demonstration
+Q05,CDFSS,During which standard date window must CDFSS beneficiaries submit their annual life certificate under current rules and are digital biometric submissions accepted?,"DOC06_C3: 31 December.
+
+3. Conditions and Exceptions
+Two important exceptions apply. First, senior CDFSS beneficiaries aged 80 years or older qualify for an early priority submission window opening on 1 October and may request free doorstep biometric verification. Second, CDFSS beneficiaries residing overseas are granted an extended deadline until | DOC05_C1: 1. Scope
+This circular defines the annual life verification procedure for beneficiaries receiving monthly support under the Coal Dependents Family Support Scheme (CDFSS).
+
+2. Submission Window and Mode
+All CDFSS beneficiaries must submit a signed physical life certificate in person at their zonal pension counter between 1 October and 30 N","Under current rules, Coal Dependents Family Support Scheme (CDFSS) beneficiaries must submit their signed physical life certificate in person between **1 October and 30 November** [DOC05]. 
+
+Regarding digital biometric submissions, the provided context mentions that senior CDFSS beneficiaries aged 80 or older may request ""free doorstep biometric verification"" [DOC06], but it does not explicitly state whether general digital biometric submissions are accepted.",DOC05;DOC06,"Under current Circular SYN-CDFSS-2024-10 (DOC06), standard CDFSS beneficiaries must submit their annual life certificate between 1 November and 31 December, and both digital biometric verification via the Trust portal and branch-attested paper forms are accepted (with exceptions of a 1 October early window for age 80+ and 15 January for overseas residents).",F,I,Synthetic data created for academic demonstration
+Q06,CDFSS,Under current CDFSS life certificate rules does missing 30 November freeze December family pension?,"DOC05_C1: 1. Scope
+This circular defines the annual life verification procedure for beneficiaries receiving monthly support under the Coal Dependents Family Support Scheme (CDFSS).
+
+2. Submission Window and Mode
+All CDFSS beneficiaries must submit a signed physical life certificate in person at their zonal pension counter between 1 October and 30 N | DOC10_C2: nthly family pension under CDFSS is INR 10,500 per month before applicable allowances. Any claim for unpaid family pension arrears under CDFSS must ordinarily be lodged within 24 months from the date the missed payout fell due; requests beyond 24 months require special condonation unless covered by an exception below.
+
+3. Conditions and E","Based on the provided documents, there is no mention of whether missing the 30 November deadline freezes the December family pension. The documents only state that the submission window for the signed physical life certificate is between 1 October and 30 November [DOC05_C1].",DOC05;DOC10,"No. Under current Circular SYN-CDFSS-2024-10 (DOC06), the standard window runs until 31 December, so missing 30 November no longer freezes the December pension; payouts pause only from January if verification remains pending after 31 December (15 January for overseas residents).",F,I,Synthetic data created for academic demonstration
+Q07,CRSS,What is the annual OPD medical allowance and payment schedule under CRSS?,"DOC07_C1: 1. Applicability
+This circular establishes the outpatient (OPD) medical reimbursement allowance exclusively for retired employees enrolled in the Coal Retiree Superannuation Scheme (CRSS).
+
+2. Benefit Amount and Payment Schedule
+Eligible CRSS retirees receive an annual OPD medical allowance of INR 24,000 per financial year. The allowance | DOC07_C2: 4,000 per financial year. The allowance is credited directly to the pensioner's registered bank account in four equal quarterly instalments of INR 6,000 each at the end of June, September, December, and March without requiring submission of individual pharmacy bills.
+
+3. Conditions and Exceptions
+As a mandatory exception, CRSS retirees wh","Under the Coal Retiree Superannuation Scheme (CRSS), eligible retirees receive an annual OPD medical allowance of INR 24,000 per financial year [DOC07]. This allowance is credited directly to the pensioner's registered bank account in four equal quarterly instalments of INR 6,000 each at the end of June, September, December, and March, without requiring the submission of individual pharmacy bills [DOC07].
+
+**Source Documents:** DOC07",DOC07,"Under CRSS Circular SYN-CRSS-2023-02 (DOC07), eligible CRSS retirees receive INR 24,000 per financial year paid in four quarterly instalments of INR 6,000 at the end of June, September, December, and March (unless residing in a designated Trust hospital zone without submitting an annual opt-out by 31 January).",F,I,Synthetic data created for academic demonstration
+Q08,CDFSS,How much annual OPD medical allowance does a CDFSS beneficiary receive and when is it paid?,"DOC08_C1: 1. Applicability
+This circular specifies the annual outpatient (OPD) medical allowance exclusively for family pension beneficiaries enrolled in the Coal Dependents Family Support Scheme (CDFSS).
+
+2. Benefit Amount and Payment Schedule
+Eligible CDFSS beneficiaries receive an annual OPD medical allowance of INR 15,000 per financial year. Un | DOC07_C1: 1. Applicability
+This circular establishes the outpatient (OPD) medical reimbursement allowance exclusively for retired employees enrolled in the Coal Retiree Superannuation Scheme (CRSS).
+
+2. Benefit Amount and Payment Schedule
+Eligible CRSS retirees receive an annual OPD medical allowance of INR 24,000 per financial year. The allowance","Eligible Coal Dependents Family Support Scheme (CDFSS) beneficiaries receive an annual OPD medical allowance of INR 15,000 per financial year (DOC08).",DOC08,"Under CDFSS Circular SYN-CDFSS-2023-02 (DOC08), eligible CDFSS beneficiaries receive INR 15,000 per financial year paid as a single annual lump sum in April (with an extra INR 5,000 paediatric top-up for minor orphan beneficiaries submitting school/college enrolment proof before 31 March).",F,I,Synthetic data created for academic demonstration
+Q09,CRSS,What is the minimum monthly basic pension and standard unpaid arrears claim window under CRSS?,"DOC09_C1: 1. Applicability
+This circular establishes the revised minimum monthly pension floor and unpaid arrears claim window exclusively for the Coal Retiree Superannuation Scheme (CRSS).
+
+2. Minimum Pension and Arrears Limitation Period
+Effective 1 January 2024, the minimum monthly basic pension payable to any eligible CRSS retiree is INR 14,500 | DOC09_C2: any eligible CRSS retiree is INR 14,500 per month before Dearness Relief. Claims for unpaid or underpaid monthly pension arrears under CRSS must be submitted to the Pension Cell within 36 months from the date the arrear originally fell due; claims submitted after 36 months ordinarily lapse.
+
+3. Conditions and Exceptions
+As a binding exce","The minimum monthly basic pension for any eligible CRSS retiree is INR 14,500 per month (before Dearness Relief), and the standard unpaid arrears claim window is 36 months from the date the arrear originally fell due [DOC09].",DOC09,"Under CRSS Circular SYN-CRSS-2024-01 (DOC09), the minimum monthly basic pension is INR 14,500 per month before Dearness Relief, and unpaid arrears must be claimed within 36 months from when due (except claims delayed by pending court or vigilance clearance filed within 90 days of the final order).",F,I,Synthetic data created for academic demonstration
+Q19,CDFSS,What extra medical allowance is available for minor orphan beneficiaries under CDFSS and what proof must be submitted?,"DOC08_C3: the base INR 15,000 payment.
+
+3. Conditions and Exceptions
+As a special exception for dependent children, minor orphan beneficiaries drawing family pension under CDFSS qualify for an additional paediatric medical top-up of INR 5,000 per year (bringing their annual total to INR 20,000). To claim the INR 5,000 top-up, the guardian must upl | DOC14_C2: e or active contributing member, eligible CDFSS dependents may claim a one-time funeral and transition grant of INR 18,000, provided the claim with a municipal death certificate is submitted within 60 days of the member's passing. Separately, CDFSS family pensioners completing 80 years of age receive a 15% age-linked top-up on their month","Minor orphan beneficiaries drawing family pension under CDFSS qualify for an additional paediatric medical top-up of INR 5,000 per year [DOC08]. To claim this top-up, the guardian must upload the required documentation (as specified in the guidelines) [DOC08].",DOC08,"Under Circular SYN-CDFSS-2023-02 (DOC08), minor orphan beneficiaries under CDFSS qualify for an extra paediatric medical top-up of INR 5,000 per year above the base INR 15,000 (total INR 20,000), provided the guardian uploads valid annual school or college enrolment proof before 31 March.",F,I,Synthetic data created for academic demonstration

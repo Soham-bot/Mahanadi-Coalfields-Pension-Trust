@@ -1,0 +1,20 @@
+Synthetic data created for academic demonstration (Case Study 120 - Part B).
+All schemes, circular numbers, dates, amounts, and rules below are fictional.
+
+Document ID: DOC04
+Circular No: SYN-CRSS-2025-07
+Title: Revised Dearness Relief Rate at 52 Percent for CRSS Pensioners (Supersedes SYN-CRSS-2022-07)
+Scheme: Coal Retiree Superannuation Scheme (CRSS)
+Issue Date: 2025-06-25
+Effective From: 2025-07-01
+Effective To: 2099-12-31
+Superseded By: NONE
+
+1. Supersession and Rate Revision
+This circular supersedes Circular SYN-CRSS-2022-07 (DOC03) with effect from 1 July 2025 for all members of the Coal Retiree Superannuation Scheme (CRSS).
+
+2. Current Dearness Relief Rate and Disbursement
+Under current CRSS rules, Dearness Relief is increased from 38% to 52% of the sanctioned monthly basic pension. The 52% Dearness Relief is paid monthly together with the regular pension payout on the first working day of each month and continues to be computed on the full basic pension before commutation deductions.
+
+3. Conditions and Exceptions
+If a CRSS pensioner accepts re-employment in any public-sector coal subsidiary, payment of the 52% Dearness Relief is suspended for the full duration of re-employment. As an explicit exception, pensioners serving in purely honorary advisory roles without fixed monthly remuneration retain full Dearness Relief provided they file a no-remuneration declaration annually in April. Failure to disclose paid re-employment triggers recovery of excess DR.

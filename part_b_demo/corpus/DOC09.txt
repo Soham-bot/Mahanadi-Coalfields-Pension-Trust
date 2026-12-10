@@ -1,0 +1,20 @@
+Synthetic data created for academic demonstration (Case Study 120 - Part B).
+All schemes, circular numbers, dates, amounts, and rules below are fictional.
+
+Document ID: DOC09
+Circular No: SYN-CRSS-2024-01
+Title: Minimum Monthly Pension Floor and Arrears Claim Window under CRSS
+Scheme: Coal Retiree Superannuation Scheme (CRSS)
+Issue Date: 2023-12-18
+Effective From: 2024-01-01
+Effective To: 2099-12-31
+Superseded By: NONE
+
+1. Applicability
+This circular establishes the revised minimum monthly pension floor and unpaid arrears claim window exclusively for the Coal Retiree Superannuation Scheme (CRSS).
+
+2. Minimum Pension and Arrears Limitation Period
+Effective 1 January 2024, the minimum monthly basic pension payable to any eligible CRSS retiree is INR 14,500 per month before Dearness Relief. Claims for unpaid or underpaid monthly pension arrears under CRSS must be submitted to the Pension Cell within 36 months from the date the arrear originally fell due; claims submitted after 36 months ordinarily lapse.
+
+3. Conditions and Exceptions
+As a binding exception, if an arrears claim under CRSS was delayed solely because of a pending court case or departmental vigilance clearance proceeding, the standard 36-month limitation cutoff does not apply. In such cases, the retiree remains eligible to claim full arrears provided the application and certified closure order are filed within 90 days of the final clearance or judicial order.

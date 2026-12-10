@@ -1,0 +1,20 @@
+Synthetic data created for academic demonstration (Case Study 120 - Part B).
+All schemes, circular numbers, dates, amounts, and rules below are fictional.
+
+Document ID: DOC03
+Circular No: SYN-CRSS-2022-07
+Title: Dearness Relief Revision for CRSS Pensioners (2022 Schedule)
+Scheme: Coal Retiree Superannuation Scheme (CRSS)
+Issue Date: 2022-06-22
+Effective From: 2022-07-01
+Effective To: 2025-06-30
+Superseded By: DOC04
+
+1. Overview
+This circular notifies the Dearness Relief (DR) rate payable under the Coal Retiree Superannuation Scheme (CRSS) for the 2022–2025 review cycle.
+
+2. Dearness Relief Rate and Payment Frequency
+Effective 1 July 2022, Dearness Relief under CRSS is fixed at 38% of the sanctioned monthly basic pension. Dearness Relief is credited monthly along with the base pension disbursement and is revised on an annual review cycle in July subject to Trust Board approval.
+
+3. Conditions and Exceptions
+Dearness Relief is calculated strictly on the original basic pension prior to any lump-sum commutation deduction, so pensioners who commuted part of their pension continue to receive DR on 100% of their basic pension. However, pensioners holding a full-time salaried contract with any coal subsidiary have DR paused for the duration of that contract and must notify the Pension Cell within 15 days of re-employment.

@@ -1,0 +1,25 @@
+CASE STUDY 120 - STEP 14 QUALITY CHECKLIST
+============================================================
+[PASS] Section present: 140.1(a)
+[PASS] Section present: 140.1(b)
+[PASS] Section present: 140.2(a)
+[PASS] Section present: 140.2(b)
+[PASS] Section present: 140.2(c)
+[PASS] Section present: Task 140.3
+[PASS] Section present: Task 140.4
+[PASS] Section present: Task 140.5
+[PASS] Deliverables mapped in Section 10
+[PASS] Part A & B unit tests (9 tests) (OK)
+[PASS] Part A 2x2 totals shown (320, 80, 293, 107, 400)
+[PASS] Part B 2x2 totals shown (n = 30)
+[PASS] Part A & B separation & synthetic notice
+[PASS] Assumptions Register A1-A20 in Appendix A
+[PASS] All 8 figures numbered & captioned
+[PASS] All 11+ tables numbered & captioned
+[PASS] No banned phrases or placeholders ([])
+[PASS] No exclamation marks in prose
+[PASS] Step 0 cover details present
+[PASS] IEEE References real & present
+[PASS] Zero API keys in repo outside .env ([])
+[PASS] .env listed in .gitignore
+[PASS] PDF generated and non-empty

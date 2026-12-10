@@ -1,0 +1,2 @@
+Synthetic data created for academic demonstration.
+All 30 questions and reference answers in golden_set.csv correspond solely to the fictional synthetic corpus in part_b_demo/corpus/ for Case Study 120 Part B academic demonstration.

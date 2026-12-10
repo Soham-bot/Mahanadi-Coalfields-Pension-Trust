@@ -1,0 +1,20 @@
+Synthetic data created for academic demonstration (Case Study 120 - Part B).
+All schemes, circular numbers, dates, amounts, and rules below are fictional.
+
+Document ID: DOC10
+Circular No: SYN-CDFSS-2024-01
+Title: Minimum Family Pension Floor and Arrears Claim Window under CDFSS
+Scheme: Coal Dependents Family Support Scheme (CDFSS)
+Issue Date: 2023-12-18
+Effective From: 2024-01-01
+Effective To: 2099-12-31
+Superseded By: NONE
+
+1. Applicability
+This circular establishes the minimum monthly family pension floor and unpaid arrears claim window exclusively for beneficiaries under the Coal Dependents Family Support Scheme (CDFSS).
+
+2. Minimum Family Pension and Arrears Limitation Period
+Effective 1 January 2024, the minimum monthly family pension under CDFSS is INR 10,500 per month before applicable allowances. Any claim for unpaid family pension arrears under CDFSS must ordinarily be lodged within 24 months from the date the missed payout fell due; requests beyond 24 months require special condonation unless covered by an exception below.
+
+3. Conditions and Exceptions
+As a protective exception, where the CDFSS beneficiary is a differently abled dependent certified by a Trust Medical Board, no time bar applies to unpaid arrears claims. Certified differently abled dependents or their legal guardians may file arrears claims at any time without facing the 24-month cutoff, provided the original Medical Board disability certificate accompanies the claim dossier.

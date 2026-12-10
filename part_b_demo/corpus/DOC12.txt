@@ -1,0 +1,20 @@
+Synthetic data created for academic demonstration (Case Study 120 - Part B).
+All schemes, circular numbers, dates, amounts, and rules below are fictional.
+
+Document ID: DOC12
+Circular No: SYN-CDFSS-2024-06
+Title: Mandatory KYC Verification and SLA for Bank Account Changes under CDFSS
+Scheme: Coal Dependents Family Support Scheme (CDFSS)
+Issue Date: 2024-05-24
+Effective From: 2024-06-01
+Effective To: 2099-12-31
+Superseded By: NONE
+
+1. Scope
+This circular prescribes the bank account modification procedure and turnaround timeline for beneficiaries under the Coal Dependents Family Support Scheme (CDFSS).
+
+2. Processing SLA and Verification Requirements
+Under CDFSS, bank account change requests require 21 working days for verification and audit approval. Unlike self-service retiree schemes, CDFSS beneficiaries must complete mandatory in-person verification or scheduled video KYC with a regional Pension Cell officer before the new account is activated, in order to guard against unauthorised dependent-account diversion.
+
+3. Conditions and Exceptions
+Joint bank accounts are normally prohibited for adult sole beneficiaries under CDFSS. As a strict exception, joint accounts are permitted solely where the beneficiary is a minor or a medically certified incapacitated dependent, in which case the joint account must be operated strictly with the court-appointed or Trust-registered legal guardian whose KYC documents are also verified on file.

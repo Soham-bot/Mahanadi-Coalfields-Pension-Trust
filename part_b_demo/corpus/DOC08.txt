@@ -1,0 +1,20 @@
+Synthetic data created for academic demonstration (Case Study 120 - Part B).
+All schemes, circular numbers, dates, amounts, and rules below are fictional.
+
+Document ID: DOC08
+Circular No: SYN-CDFSS-2023-02
+Title: Annual Outpatient Medical Allowance under CDFSS
+Scheme: Coal Dependents Family Support Scheme (CDFSS)
+Issue Date: 2022-12-20
+Effective From: 2023-01-01
+Effective To: 2099-12-31
+Superseded By: NONE
+
+1. Applicability
+This circular specifies the annual outpatient (OPD) medical allowance exclusively for family pension beneficiaries enrolled in the Coal Dependents Family Support Scheme (CDFSS).
+
+2. Benefit Amount and Payment Schedule
+Eligible CDFSS beneficiaries receive an annual OPD medical allowance of INR 15,000 per financial year. Unlike the quarterly schedule of other schemes, the CDFSS allowance is disbursed as a single annual lump sum in the month of April directly into the beneficiary's registered pension account. Beneficiaries do not need to upload retail pharmacy receipts to receive the base INR 15,000 payment.
+
+3. Conditions and Exceptions
+As a special exception for dependent children, minor orphan beneficiaries drawing family pension under CDFSS qualify for an additional paediatric medical top-up of INR 5,000 per year (bringing their annual total to INR 20,000). To claim the INR 5,000 top-up, the guardian must upload valid annual school or college enrolment proof to the Trust portal before 31 March each year.

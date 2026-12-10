@@ -1,0 +1,20 @@
+Synthetic data created for academic demonstration (Case Study 120 - Part B).
+All schemes, circular numbers, dates, amounts, and rules below are fictional.
+
+Document ID: DOC07
+Circular No: SYN-CRSS-2023-02
+Title: Annual Outpatient Medical Allowance under CRSS
+Scheme: Coal Retiree Superannuation Scheme (CRSS)
+Issue Date: 2022-12-20
+Effective From: 2023-01-01
+Effective To: 2099-12-31
+Superseded By: NONE
+
+1. Applicability
+This circular establishes the outpatient (OPD) medical reimbursement allowance exclusively for retired employees enrolled in the Coal Retiree Superannuation Scheme (CRSS).
+
+2. Benefit Amount and Payment Schedule
+Eligible CRSS retirees receive an annual OPD medical allowance of INR 24,000 per financial year. The allowance is credited directly to the pensioner's registered bank account in four equal quarterly instalments of INR 6,000 each at the end of June, September, December, and March without requiring submission of individual pharmacy bills.
+
+3. Conditions and Exceptions
+As a mandatory exception, CRSS retirees whose registered permanent residence lies within a designated Trust hospital zone automatically receive cashless outpatient treatment at the Trust dispensary instead of the quarterly INR 6,000 cash allowance. Any retiree in a hospital zone who prefers the INR 24,000 cash allowance must file an annual cashless-opt-out declaration with the Pension Cell on or before 31 January prior to the financial year.

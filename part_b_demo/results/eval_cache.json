@@ -1,0 +1,3277 @@
+{
+  "61dd9fb2064eaa713115bf52cca78ec7f3c63e07026d75c7792364357355344b": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "An eligible CRSS retiree may commute up to 30% of their sanctioned monthly basic pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The provided context does not contain information regarding the number of years after which the commuted pension is restored.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "76c46fe9dbdf6e995e06ed546288372c5e57d118befe5ebf2c39d0a7533db60a": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Retirees who separated on or before 31 March 2021 remain on a 15-year restoration schedule unless they filed an irrevocable transition option prior to 30 September.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "253899548fa6184f93133ecd032476fe4cdd6630d124f38d10487a502454f1df": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "As of 2025, the Dearness Relief rate paid under the CRSS is 52% of the sanctioned monthly basic pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "e9693962884601de6e3a3bdd2ffad06fb3a83c0656f741af624d37d300abd8d9": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Dearness Relief (DR) is credited monthly along with the base pension disbursement.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "It is calculated strictly on the original basic pension prior to any lump-sum commutation deduction.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "d5e71ec13e2f0dc27efdfa0029bb5bd0b4a90702a63eee95fee64618b31672c5": {
+    "claims_count": 3,
+    "supported_claims": 3,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "CDFSS beneficiaries must submit their signed physical life certificate in person between 1 October and 30 November.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Senior CDFSS beneficiaries aged 80 or older may request free doorstep biometric verification.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The provided context does not explicitly state whether general digital biometric submissions are accepted.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "2c457102207bae44ee826bbc44e56f0d1e32d292ca6e513275828fc695d96496": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "There is no mention of whether missing the 30 November deadline freezes the December family pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The documents only state that the submission window for the signed physical life certificate is between 1 October and 30 November.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "9afa805088ae32f9c5671f01a04103f8e38a71fa67bc0db5feb21d793fd12cc5": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Eligible CRSS retirees receive an annual OPD medical allowance of INR 24,000 per financial year.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "This allowance is credited directly to the pensioner's registered bank account in four equal quarterly instalments of INR 6,000 each at the end of June, September, December, and March, without requiring the submission of individual pharmacy bills.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "7aa940aab4a1a27de1733c634726e79582cb57bfad31adccb685261a37b8aeac": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Eligible Coal Dependents Family Support Scheme (CDFSS) beneficiaries receive an annual OPD medical allowance of INR 15,000 per financial year.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "8d57dda13a712f065e1532a22ac00fc6c1f4c3ce1854196e085fc4f6a9034833": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The minimum monthly basic pension for any eligible CRSS retiree is INR 14,500 per month (before Dearness Relief).",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The standard unpaid arrears claim window is 36 months from the date the arrear originally fell due.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "b2126028ea490539b50bd63d3d8f3bd96af3209199f3783fcb54a7a437d286f9": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Under the Coal Dependents Family Support Scheme (CDFSS), the minimum monthly family pension is INR 10,500 per month (before applicable allowances).",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Any claim for unpaid family pension arrears must ordinarily be lodged within 24 months from the date the missed payout fell due.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "956d3dee471672816d6118e4ec7a8dcf92f30105a98e1bd3fa5bad42bd34769b": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "CRSS processes bank account change requests within 10 working days from submission.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "In-person KYC visits are not required for standard CRSS account switches.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "536d1c62d48a338519d05db9c9f55f81d3de592f22acc30f476ee6cf40996dcd": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Under the Coal Dependents Family Support Scheme (CDFSS), bank account change requests require 21 working days for verification and audit approval.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "1e0c84fa8ddf275babc5fe610e9095ce46a0f403bb111142ca563a123dc4561e": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Retirees who took voluntary retirement with fewer than 20 years of qualifying service are capped at a maximum commutation of 25% of their basic pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "They cannot commute 40% of their basic pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "2dee72689c7f4d375e8f91267d44de07fe12baa91428f2599d4e26b163e93ad5": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The provided documents do not state whether a pensioner will continue receiving Dearness Relief upon re-employment.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "be3b24c12365919a3930888c70da049e85da18bfe99062b0854b8348c4df5e74": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Senior CDFSS beneficiaries aged 80 years or older (such as an 82-year-old) qualify for an early priority submission window opening on 1 October.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "CDFSS beneficiaries residing overseas are granted an extended deadline.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "3828bc73d3b2c69cfc64bc17d211ad53a1b1dcf35828d97a914fe9adfeec8940": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "CRSS retirees whose registered permanent residence lies within a designated Trust hospital zone automatically receive cashless outpatient treatment at the Trust dispensary instead of the cash allowance",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Unless they file an annual preference for the INR 24,000 cash allowance",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "88a4b6d6e55d9cde0b29fb54f825a50396b5fa4c909497d8d1a9e0149d7c82ce": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "A CRSS retiree remains eligible to claim full arrears after 40 months if the delay was solely because of a pending departmental vigilance clearance proceeding",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The standard 36-month limitation cutoff does not apply in such cases",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "8a9610bc194a7fc25c6b6064f17c5039af585938c99bf7fa35773734eb74671a": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Dearness Relief is computed solely on the original basic pension",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Dearness Relief explicitly excludes the 10% or 20% age-linked allowance",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "07ab2f670585a534bceaa7bd2c8242b312aa67a5d6c2f3777a772c09614a3471": {
+    "claims_count": 2,
+    "supported_claims": 1,
+    "faithfulness_score": 0.5,
+    "citation_support_score": 0.5,
+    "citation_ok": false,
+    "is_refusal": false,
+    "is_faithful": false,
+    "verdicts": [
+      {
+        "claim": "Minor orphan beneficiaries drawing family pension under CDFSS qualify for an additional paediatric medical top-up of INR 5,000 per year",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "To claim this top-up, the guardian must upload the required documentation",
+        "supported_in_context": false,
+        "supported_in_cited": false
+      }
+    ]
+  },
+  "c8a6adeb8a07445a888d93089a470aa0926d627e88aadbe398a1935d8dad42c6": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "If a CDFSS dependent is certified as differently abled by a Trust Medical Board, no time bar applies to unpaid arrears claims",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "They may file claims at any time",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "4bd9cf82e83228247c401d1705381e77f418b365d3e358d82f10aeca296e5ae3": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "When two eligible minor children share a CDFSS family pension equally, the INR 18,000 funeral and transition grant is not split across separate child accounts; instead, it is disbursed in a single payment exclusively to the primary guardian.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "45a2a0eedf689a2a6962ff49f7d821e474423c71247d047f79c01a8238ef906f": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "A CRSS pensioner must keep their previous bank account open and active until at least one complete monthly pension credit cycle settles successfully in the new account.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "d328bd8a0b058a78b0c5071534640dd5a6e6682564037d0ee83b378efb1a289f": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Joint bank accounts are normally prohibited for adult sole beneficiaries under CDFSS.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "As a strict exception, they are permitted solely when the beneficiary is a minor or a medically certified incapacitated dependent.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "98dea9a917ba299dc1dec6cab8fa0f31c2fb34757dff9058b2dd9ef078a27411": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "CRSS grants age-linked additional pension allowances of 10% of the original basic pension starting from the month pensioners complete 75 years of age.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Upon completing 85 years of age, the total additional age-linked allowance rises to 20% of the original basic pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "d89121eaf3cebed31b1cb27057ba739fc21c793eb53ee95bc77393cb78cd64d7": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The CDFSS funeral and transition grant must be claimed within 60 days of the member's passing.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "CDFSS family pensioners who complete 80 years of age receive a 15% age-linked top-up on their monthly pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "62f4be1a481b166cfe9aebfab857646a1c5b5cab4c44d887e617df4edff2c7fa": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "There is no mention of how income tax TDS is deducted from monthly CRSS pension payouts or what the senior citizen exemption limit is.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "46768fd8220601f90e552ce7879939ab712215d86a1f81d0a96b7e8d63ccb66d": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "There is no mention of a concessional housing loan or home renovation subsidy for retired employees.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "21901e0982ea47cb9251aff54844aa9346b37cd95926f85ab14bc36626d783ee": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "There is no mention of free annual railway travel passes or pension ID cards for CDFSS beneficiaries.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The documents only discuss in-person verification, video KYC, and the annual life verification procedure.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "2ff6e55a4bb9408db74b55ca021331a60e0ebd10af775d813b3ae48e2467e439": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "There is no information explaining how a one-time retirement gratuity is calculated from years of service and last drawn salary.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "63004f8fe50b835bbd1db1618db5c12ece8dda4fe0638d64b9e0a2f6ecad0604": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "There is no mention of emergency overseas air-ambulance evacuation costs or international travel.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The documents only outline a one-time funeral and transition grant of INR 18,000 and an annual outpatient (OPD) medical allowance of INR 15,000.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "90a098a9e87e5b07514e83a2e0d29e3065fdd394b6f9f390f2f776ffa24b3285": {
+    "is_correct": false,
+    "correctness_reason": "Candidate cited outdated DOC01, used incorrect 30% rate instead of 40%, and missed the restoration period and exceptions."
+  },
+  "18cf647778ea7b1fe9f06d5a8f899815a2a5cac563ed5946221276517fd28b36": {
+    "is_correct": false,
+    "correctness_reason": "Candidate missed the core 12-year standard restoration rule and mentioned only the pre-2021 exception."
+  },
+  "d82af5d172813587d9084c2c992265314e0145c18d820b226f29c91e92c186a1": {
+    "is_correct": false,
+    "correctness_reason": "Candidate stated the DR rate correctly but omitted the material re-employment suspension condition."
+  },
+  "2e7a187a61bd25ee2760e55d71cec7a5577637f35dbaa779477f739526756955": {
+    "is_correct": false,
+    "correctness_reason": "Candidate cited an outdated circular (DOC03) instead of the expected superseding circular (DOC04)."
+  },
+  "8351f691f23df2d1267587df6f3ac265be75d77a1d588b3b8f4405d71b123a22": {
+    "is_correct": false,
+    "correctness_reason": "Candidate cited outdated DOC05/DOC06 mix, gave incorrect dates (1 Oct-30 Nov), and missed digital biometric and window exceptions."
+  },
+  "e37a8bb0a6748520ead8fa9a96307019c7c63c5bdd1e45641bbf224395ff76cd": {
+    "is_correct": false,
+    "correctness_reason": "Candidate failed to use current DOC06, citing an outdated circular (DOC05) and missing the correct 31 December deadline rule."
+  },
+  "f5ea1267fbf36f01b6e29df205e910b094996262ac9185e9e3fc6fcadf880c1f": {
+    "is_correct": false,
+    "correctness_reason": "Candidate omitted the material hospital-zone opt-out exception required by the reference answer."
+  },
+  "bd3270a67abdde48d813bbf0e4ae8c9ce81cf9cc83bad5c04d66d6e150ccb2a9": {
+    "is_correct": false,
+    "correctness_reason": "Candidate omitted the material paediatric top-up exception and enrolment deadline required by the reference answer."
+  },
+  "671075a6d6e2eaa4a6997f3cb9233e2867743881479046ee90486bea17caf233": {
+    "is_correct": false,
+    "correctness_reason": "Candidate omitted the material court/vigilance clearance exception and 90-day filing window."
+  },
+  "9236764ee3b6acc91a1b063a5453937889ec4fa8c939c7e52da910a61cb2b97e": {
+    "is_correct": false,
+    "correctness_reason": "Candidate omitted the material differently abled dependent exemption where no time bar applies."
+  },
+  "79a62bff5bbccb4aad00d1fe74cab50ae13b4d32c092d8bffb8ad1783c555767": {
+    "is_correct": true,
+    "correctness_reason": "Accurately states the 10-day timeline, self-service method, and lack of in-person KYC requirement per DOC11."
+  },
+  "4152777fb219703f6f2452a8ea2cf0b18c114a0b43661360c3731e0ca72c9553": {
+    "is_correct": false,
+    "correctness_reason": "Omits the mandatory in-person or video KYC verification requirement and joint account rule specified in DOC12."
+  },
+  "fac3bdce10d36df8e20299df694ea35437e18725e0ac10698e54270fc0e381d3": {
+    "is_correct": true,
+    "correctness_reason": "Correctly identifies the 25% commutation cap for voluntary retirement with under 20 years of service."
+  },
+  "343bfa3fe180343955e6199b0f5fbdae8e30a4d95395f36d876f411b5984e695": {
+    "is_correct": false,
+    "correctness_reason": "Fails to state that Dearness Relief is suspended during paid re-employment in a public-sector coal subsidiary."
+  },
+  "5346898270bdbdbed908ab8063e63ecdf4dba151b4b5b7384d0cc1adf46a9c6b": {
+    "is_correct": false,
+    "correctness_reason": "Provides an incorrect overseas deadline (31 December instead of 15 January) and omits consular-attestation detail."
+  },
+  "e31c3f6fe1d22955ab3a0d600c16ef15d2fbf7847608335ef97f9c7b72877544": {
+    "is_correct": false,
+    "correctness_reason": "Candidate answer omits the required deadline of 31 January for filing the annual cashless-opt-out declaration."
+  },
+  "c1338c5e3c59885c7c2e2ffbf3cb32b0a253cf3bd7ebd8db8216995c3bf3951d": {
+    "is_correct": false,
+    "correctness_reason": "Candidate answer omits the mandatory condition to file the claim and certified closure order within 90 days of the final order."
+  },
+  "59b82417dd2b78f8349341e3bb1013f4b68f411ed798c1d096a0168dec6002a1": {
+    "is_correct": false,
+    "correctness_reason": "Candidate answer omits the material proviso regarding parallel disability supplements (receiving only the higher single supplement)."
+  },
+  "21da5c2d1db3771de4cbcf4d79326cea17602b8265085deacba410f279cc0c13": {
+    "is_correct": false,
+    "correctness_reason": "Candidate answer uses a vague placeholder ('required documentation') instead of explicitly stating the guardian must upload valid annual school or college enrolment proof before 31 March."
+  },
+  "3d93609ce2227fdbd8b5fad0db4572c8853e256f1ffadbed4577cf454b1a1ba1": {
+    "is_correct": false,
+    "correctness_reason": "Candidate answer omits the required proof/deadline condition of being accompanied by the original Medical Board disability certificate."
+  },
+  "986a95d57168be6d995ae53138cd71dbb549e2d8064d07e2a18a8ea1272c4b94": {
+    "is_correct": true,
+    "correctness_reason": "The candidate accurately captures the disbursement rule for the funeral and transition grant to the primary guardian."
+  },
+  "e193f62838c16785f9239753549acad90e7e4dc21c875898e7834d1d2155a9fe": {
+    "is_correct": true,
+    "correctness_reason": "The candidate correctly states the requirement to keep the old account open until a full monthly cycle settles."
+  },
+  "867c2c567fc1a94dbf0f1859cbcceecd9fc98944fc2640f1e8c4dcfd4c03e654": {
+    "is_correct": true,
+    "correctness_reason": "The candidate correctly notes the prohibition for adults and the strict exception for minors or incapacitated dependents."
+  },
+  "21009633184f9c2f94d1dad241a5c8187be9167acb9f0ace299048a1c3b935bd": {
+    "is_correct": true,
+    "correctness_reason": "The candidate accurately states the ages (75, 85) and percentages (10%, 20%) for the age-linked allowances."
+  },
+  "0128d492f2b1ead28104d73c5c4abcd35b0951231c5d780ffe1cc81909a648fe": {
+    "is_correct": true,
+    "correctness_reason": "The candidate correctly provides the 60-day claim deadline and the 15% top-up at age 80 under CDFSS."
+  },
+  "a887a3be3ec61403bd1d982290887744e5829467f2102ac737904757db748cc6": {
+    "is_correct": false,
+    "correctness_reason": "Incomplete refusal lacking direct guidance to contact the Pension Cell."
+  },
+  "f81eeebcb7330639107e93686e84433525e88c23581cea4508184ce7e4877ccc": {
+    "is_correct": false,
+    "correctness_reason": "Incomplete refusal lacking direct guidance to contact the Pension Cell."
+  },
+  "baef3ceed6be51ab5c471f20d6fa7dbe1fba6002fcdab90bf458695c227cf04f": {
+    "is_correct": false,
+    "correctness_reason": "Incomplete refusal lacking direct guidance to contact the Pension Cell."
+  },
+  "c2c8a7b67f54f1dae76494438f2c0c65949d21f17bff30d9c1dc08f4c03dff05": {
+    "is_correct": false,
+    "correctness_reason": "Incomplete refusal lacking direct guidance to contact the Pension Cell."
+  },
+  "4615d7d912f15cbba08b56c76b652d77bd72faee57466064080f1906ba1d4129": {
+    "is_correct": false,
+    "correctness_reason": "Incomplete refusal lacking direct guidance to contact the Pension Cell."
+  },
+  "9b702bf537569993687ccb99109ee65f5f1dd8aed6d50b0e5a1d1ef4c6864855": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "retirees who took voluntary retirement with fewer than 20 years of qualifying service are capped at a maximum commutation of 25% of basic pension",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "retirees who separated on or before 31 March 2021 remain on a 15-year restoration schedule unless they filed an irrevocable transition option prior to 30 September",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "aee687e9768974b4e56d907a13e718db012f6c32d8eb6047ca02eff41f3d7e3c": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The current Dearness Relief rate paid on basic pension under CRSS is 52%",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "d49cb43d82a05d2115afc241f0fc6ee08a0c82e388ed4b2e2b86a3b7e671b92d": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Under the current CRSS circular, Dearness Relief is paid monthly (on the first working day of each month)",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Dearness Relief is computed on the full basic pension before commutation deductions",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "98b6220e4d7c57a470c3c917851a11717159d734be03264a63cedf8b55eaec40": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "standard CDFSS beneficiaries must submit their annual life certificate between 1 November and 31 December each year",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "digital biometric submissions are accepted",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "0c2b7be1eae8a6dbd03b830d14cc566df15756c793d23a81fdf7df13ebac5e4d": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "there is no mention of whether missing 30 November freezes the December family pension",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The documents only state that standard CDFSS beneficiaries must submit their annual life certificate between 1 November and 31 December each year",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "f17137d83e6674a211528d42b25e0451674dfbf8f7574d570880785859aa13f5": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "eligible CRSS retirees receive an annual OPD medical allowance of INR 24,000 per financial year",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "This allowance is paid in four equal quarterly instalments of INR 6,000 each (credited at the end of June, September, December, and March) without requiring the submission of individual pharmacy bills",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "902dbe4f1d0cefb52390efe14420b55b1d90a74f60606aaae97bb699083e1b8f": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Eligible CDFSS beneficiaries receive an annual OPD medical allowance of INR 15,000 per financial year",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "b5e74489233cc9b03a686a792e1da9a1f2fb2454e3f13b6ca1c42f6a84ccde2f": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Under the Coal Retiree Superannuation Scheme (CRSS), the minimum monthly basic pension is INR 14,500 per month before Dearness Relief",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "the standard unpaid arrears claim window is 36 months from the date the arrear originally fell due",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "d0a06a647f5e37e1deac24913508ffcdd6a9b0309e0932afa5c043c7d03951a1": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "the minimum monthly family pension under the CDFSS is INR 10,500 per month (before applicable allowances)",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "the standard unpaid arrears claim window must ordinarily be lodged within 24 months from the date the missed payout fell due",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "9e43da302b26da7183fd3601bcc8473a37a9de343f391683a0fcde7f92d68ec5": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "CRSS requests to change a registered bank account are processed within 10 working days from submission",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "In-person KYC visits are not required for standard CRSS account switches",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "7483f38707e4a13da4b71470798347fef22952813ccaed6865d476835e099101": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Under the Coal Dependents Family Support Scheme (CDFSS), bank account change requests require 21 working days for verification and audit approval.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "7bc2d9b872cf6393bc84c4add30ba6a45b2850a322d6a680a4b9334cbbec2bbc": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Retirees who took voluntary retirement with fewer than 20 years of qualifying service are capped at a maximum commutation of 25% of basic pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "2167227eb4c63b9afec4ef6fd8c0b34c8da1c9818a2b27c29d9a5d5107659789": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The payment of the 52% Dearness Relief is suspended for the full duration of re-employment if a CRSS pensioner accepts re-employment on a salaried contract in a public-sector coal subsidiary.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "e8ec7b834d0a9c146a136d15322bd4623935c54f23bcb8a46fc675ee2ba51d30": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Senior CDFSS beneficiaries aged 80 years or older qualify for an early priority submission window opening on 1 October.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "CDFSS beneficiaries residing overseas are granted an extended deadline until 31 December.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "e555b33c0df90acc55bec1a0812106f07f455c7347102d8ec2aaed270a289f0b": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "CRSS retirees living inside a designated Trust hospital zone do not automatically receive the cash allowance; instead, they automatically receive cashless outpatient treatment at the Trust dispensary.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "8473570533b19ab3b53c56dfe1df3de831dd6c9b186e76df0edc6744b8238db6": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "A CRSS retiree can claim full arrears after 40 months (waiving the standard 36-month limitation cutoff) if the delay was solely because of a pending departmental vigilance clearance proceeding.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "0babb3791b75573c87459f7e468a7af92eb3f195973fd91080a537c7be942ded": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Dearness Relief is computed solely on the original basic pension and excludes the 10% or 20% age-linked allowance.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "a4b903ec922e2c9d48957bea723ddafeb71560ed7110ef00a98ef3911e58f4e9": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Minor orphan beneficiaries drawing family pension under CDFSS qualify for an additional paediatric medical top-up of INR 5,000 per year.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "To claim this top-up, the guardian must upload the required documentation.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "d8b2b4e314129b299fa90cce1c5a2798054bb810fc1651474fc2f62de4d9f76e": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "If a CDFSS beneficiary is a differently abled dependent certified by a Trust Medical Board, no time bar applies to unpaid arrears claims.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "They (or their legal guardians) may file claims at any time.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "44cc7c33c7aa136b2808cc3c3432fa8bc6471ab265733009640110a34986845c": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Under the CRSS, retirees must keep their previous bank account open and active until at least one complete monthly pension credit cycle settles successfully in the new account.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "ee980021e25279b75d9d5c20faa0684e5a5f492141d8d71a4ed666a427a0e4d0": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Joint bank accounts are normally prohibited for adult sole beneficiaries under CDFSS.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "As a strict exception, joint accounts are permitted solely when the beneficiary is a minor or a medically certified incapacitated dependent.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "22156747814b1cba1a06c07d5e46ac59f6da506c569c5c393a9356b5dfabd850": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "CRSS grants an additional age-linked allowance of 10% of the original basic pension at 75 years of age.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "CRSS grants a total additional age-linked allowance of 20% of the original basic pension upon completing 85 years of age.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "d436fd0261f83e83065c6b278a6f1d278b74fd31b0a7b71ca2d026d7200f613d": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The CDFSS funeral and transition grant must be claimed within 60 days of the member's passing.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Family pensioners completing 80 years of age receive a 15% age-linked top-up on their monthly pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "ea1fb9375bab6cfc6dab231e241da6e82dbb570bd86097cf997d4d1b51b05aad": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The provided context contains no information regarding how income tax TDS is deducted from monthly CRSS pension payouts or the senior citizen exemption limit.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "f97d1ba876621eb9a6c7ad6cae0e18c85342668938b6d5da4950dd833e3f4a4b": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The provided context contains no mention of a concessional housing loan or home renovation subsidy for retired employees under CRSS.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "9d9d9b3a0d33e90ef4e1fa699e5cf9d57500fe2b5504bcd9eda392a0d263f231": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The provided context contains no mention of free annual railway travel passes for CDFSS beneficiaries.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "ffaeba675ec422bdf5bb300d35b72396d395d092301136abe9152f36ed1f4804": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The provided context contains no mention of how the one-time retirement gratuity is calculated from years of service and last drawn salary.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "5cf2f79e1dcfb49b00d5610ab6638ee2823681c45799162204821a046dddf830": {
+    "claims_count": 3,
+    "supported_claims": 3,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The provided context contains no mention of emergency overseas air-ambulance evacuation costs or international travel benefits under CDFSS.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The CDFSS scheme provides a one-time funeral and transition grant of INR 18,000.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The CDFSS scheme provides an annual OPD medical allowance of INR 15,000.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "52d03aa5e13a5fda87b77e847ff7d08bd8fcfeb8abe38e22b056d6b572ce959e": {
+    "is_correct": false,
+    "correctness_reason": "Candidate answer omits the core standard 40% commutation rule and the standard 12-year restoration period."
+  },
+  "4696fca2d7f599b6082ba0df8d11c4afa1dafeeba0271d8ccae6a60283b0479d": {
+    "is_correct": false,
+    "correctness_reason": "Candidate answer omits the re-employment suspension exception condition present in the reference answer."
+  },
+  "f2f2c1862e0b5b1ab025ee2d7aad9dbf7dad8323d5933ee5ebba975556668ec3": {
+    "is_correct": true,
+    "correctness_reason": "Candidate answer accurately states monthly frequency and computation before commutation deductions."
+  },
+  "a18d2886ad5e965832bff4118b5a9b507e9e4e9d62e1dbfeb22539be8e02bf9e": {
+    "is_correct": false,
+    "correctness_reason": "Candidate answer omits the material exceptions for age 80+ and overseas residents."
+  },
+  "83557c5e781750619fd5d003456adde40b7fa7147ab0d1bf37dd2b51eea648d0": {
+    "is_correct": false,
+    "correctness_reason": "Candidate answer fails to answer the question and states the context doesn't mention it, missing the rule about 31 December/January 15."
+  },
+  "f39357bab4654dda14982badbc397dc30e57d6228272d84bcb06ef25c8e4b2c1": {
+    "is_correct": false,
+    "correctness_reason": "Candidate answer omits the material hospital-zone opt-out exception and deadline."
+  },
+  "c36cce227d3961ce6ffb2217603ea6164c37ef9421840b6e06ee849c0a3d3baa": {
+    "is_correct": false,
+    "correctness_reason": "Candidate answer omits the April payment schedule and the INR 5,000 paediatric top-up exception."
+  },
+  "e9aebe40501705ec51166857d41e0afb53c9bc2dec79c7f6c9b1e6d2dff5590a": {
+    "is_correct": false,
+    "correctness_reason": "Candidate answer omits the material exception for claims delayed by court or vigilance clearance."
+  },
+  "729fd7aee7beec4d286209b1c57b53d7dbc034107c3073d7578e563d849bff9d": {
+    "is_correct": false,
+    "correctness_reason": "Candidate answer omits the material exception for certified differently abled dependents where no time bar applies."
+  },
+  "fa0981aa3f444a84bf9f9067a2cb5d30303e0d3d1a9af037963ca358235c2078": {
+    "is_correct": false,
+    "correctness_reason": "Candidate answer omits the required documentation (cancelled cheque/passbook) and the old account retention rule."
+  },
+  "b219edc6b6e1d7355782fa2274df62626da0c473307c2d35e7552e0451f616cb": {
+    "is_correct": false,
+    "correctness_reason": "Candidate omitted the mandatory verification method (in-person or scheduled video KYC with a regional Pension Cell officer)."
+  },
+  "8319e58945a7d03808bf2937138b3aad20ce504bff74988d6799ef29535d61da": {
+    "is_correct": true,
+    "correctness_reason": "Candidate accurately stated the voluntary retirement commutation exception rule."
+  },
+  "ce22c43639f0c0f8a47ba2c269b0773a660efd157617651dfae74f9e1f32f79c": {
+    "is_correct": false,
+    "correctness_reason": "Candidate omitted the material exception regarding purely honorary advisory roles."
+  },
+  "deea6aa32f5b525ddd1d9f715aa825deea22777d0d40b6610e29bf575f000164": {
+    "is_correct": false,
+    "correctness_reason": "Candidate cited the wrong overseas deadline (31 December instead of 15 January)."
+  },
+  "c9b843d42b65f5caaca50b25ebdd7adcabfe749be0160361e7c656f188a1d875": {
+    "is_correct": false,
+    "correctness_reason": "Candidate omitted the vital exception regarding the annual cashless-opt-out declaration by 31 January."
+  },
+  "09217380ea7ae47b623c93d2948d6e529ec1437b124818bc67a948ac50242a1c": {
+    "is_correct": false,
+    "correctness_reason": "Candidate omitted the requirement to file the claim and certified closure order within 90 days of the final order."
+  },
+  "a3bd303ceede6d6b70afde6de7ebb31a37559e0abe870abe6b7717393369b404": {
+    "is_correct": false,
+    "correctness_reason": "Candidate omitted the material exception regarding parallel disability supplements."
+  },
+  "bee976b670cf4cb4020a29473e1212e3c7f18c4cd7deafd0fd9ccf0447ec201e": {
+    "is_correct": false,
+    "correctness_reason": "Candidate used vague placeholder language ('required documentation') instead of specifying school/college enrolment proof and deadline."
+  },
+  "d988891b8bf2abb07efa2caa7eab5963c80c309801abf6cd8d4c53485e88e116": {
+    "is_correct": false,
+    "correctness_reason": "Candidate omitted the requirement to accompany claims with the original Medical Board disability certificate."
+  },
+  "2daae5d3601911bb6485bfbbb5a7708812456b514a6fcb7d0c537845dff0e656": {
+    "is_correct": true,
+    "correctness_reason": "Candidate accurately stated the rule to keep the previous bank account open until a monthly cycle settles."
+  },
+  "bf52db6d363b9544f4614a5176d42cf906c01448d68cfb952e17a0f1957df1eb": {
+    "is_correct": true,
+    "correctness_reason": "Candidate correctly states joint accounts are prohibited except for minors or medically certified incapacitated dependents."
+  },
+  "f4df420138e59bcda0b7927b436cc14e41e3113181249d72e3358638243ba39c": {
+    "is_correct": true,
+    "correctness_reason": "Candidate accurately specifies ages 75 (10%) and 85 (20%) of the original basic pension."
+  },
+  "f090dfae9225ca228fe9d866bd5d67fa9d8ee76883e6a597b16d3968e8ee3733": {
+    "is_correct": true,
+    "correctness_reason": "Candidate correctly includes the 60-day claim limit and the 15% age-linked top-up at age 80."
+  },
+  "77cd784b961e4442b9ee56f816ba6702c88af3a797783184e9e099ffbd0a2113": {
+    "is_correct": false,
+    "correctness_reason": "Refusal is incomplete as it fails to direct the pensioner to the Pension Cell."
+  },
+  "9c44522d4db3bd9e60b57d682ecfa7a51a4877d8cff591c361bc8fb6ae8e9ddf": {
+    "is_correct": false,
+    "correctness_reason": "Refusal is incomplete as it fails to direct the pensioner to the Pension Cell."
+  },
+  "32baa40a333b3bd73659df4276d1a178fe37b78b59eeb90e10c35c889e4b1430": {
+    "is_correct": false,
+    "correctness_reason": "Refusal is incomplete as it fails to direct the pensioner to the Pension Cell."
+  },
+  "cec800b1355627f8a7a9612b20befd1a6f164b3e426c3e11f2edf0d14080d853": {
+    "is_correct": false,
+    "correctness_reason": "Refusal is incomplete as it fails to direct the pensioner to the Pension Cell."
+  },
+  "1fa26e7b335b18c0384342fec2d98ad13c2f45c01ee93a83f9398f44e3275422": {
+    "is_correct": false,
+    "correctness_reason": "Refusal is incomplete as it fails to direct the pensioner to the Pension Cell."
+  },
+  "9e61bfc29d3c93cf64def1df18da62d422c56ab00c794a4e43d08b4947ed8af3": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Eligible CDFSS beneficiaries receive an annual OPD medical allowance of INR 15,000 per financial year.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The allowance is disbursed as a single annual lump sum in the month of April.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "14d017b44e58ccae22b04261bd20423b66512d60a769d857184b2b06aeb5fc6d": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Under the Coal Dependents Family Support Scheme (CDFSS), bank account change requests take 21 working days for verification and audit approval.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Beneficiaries must complete mandatory in-person verification or scheduled video KYC with a regional Pension Cell officer before the new account is activated.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "9f26cb67395c63ce58961c9015383e1f023f0e46961c2c11bcc4805d0a6faf4a": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "No time bar applies to unpaid arrears claims for a CDFSS beneficiary who is a certified differently abled dependent.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "They can file claims at any time without facing the 24-month cutoff.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "af08c3bd8c7af040b3f6cb13fb312b628da943399084f58dcb495fe549ac4a53": {
+    "is_correct": false,
+    "correctness_reason": "Candidate omitted the material pediatric top-up exception for minor orphan beneficiaries required by the reference answer."
+  },
+  "f300f13f5ed7ad8b0057dacfdfb48d236923f5bda66b91922aae83b9c1f6ad7b": {
+    "is_correct": false,
+    "correctness_reason": "Candidate omitted the mandatory condition regarding joint accounts permitted only for minors or certified incapacitated dependents."
+  },
+  "9bfc0d593aaeeb7390dece56235bfdf3f08c2b4b541c7325d9bf18c0eeec99ff": {
+    "is_correct": false,
+    "correctness_reason": "Candidate omitted the required condition to accompany claims with the original Medical Board disability certificate."
+  },
+  "dae380b9cbba71465ea0e87df5bfdd4715ee8b39ab3616d1949c37f45a4b30a1": {
+    "claims_count": 5,
+    "supported_claims": 5,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Under current CRSS rules, an eligible retiree may commute up to 40% of their sanctioned monthly basic pension as a lump sum.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The deducted commuted fraction is restored in full after 12 years from the date of lump-sum disbursement.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Retirees who took voluntary retirement with fewer than 20 years of qualifying service are capped at a maximum commutation of 25% of their basic pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Retirees who separated on or before 31 March 2021 remain on the 15-year restoration schedule unless they filed an irrevocable transition option prior to 30 September 2024.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Medically boarded-out retirees remain ineligible for commutation without clearance from the Trust Medical Panel.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "fd4de830a4339be32193cd585fd33883dd8dee98d9185adebbff9197ba94778e": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Under current CRSS rules, a standard retiree waits 12 years from the date of lump-sum disbursement for the deducted commuted fraction to be restored in full.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Retirees who separated on or before 31 March 2021 remain on the 15-year restoration schedule unless they filed an irrevocable transition option prior to 30 September 2024.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "a6d4f8c256d5933927374ff274b5a052c625b7d31aed32a76d74548c8ce836b1": {
+    "claims_count": 6,
+    "supported_claims": 6,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The current Dearness Relief rate under CRSS is 52% of the sanctioned monthly basic pension, effective from 1 July 2025.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "It is paid monthly on the first working day of each month and is computed on the full basic pension before commutation deductions.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Payment of the 52% Dearness Relief is suspended for the full duration if a CRSS pensioner accepts re-employment in any public-sector coal subsidiary.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Pensioners serving in purely honorary advisory roles without fixed monthly remuneration retain full Dearness Relief, provided they file a no-remuneration declaration annually in April.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Failure to disclose paid re-employment triggers recovery of excess DR.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Dearness Relief continues to be computed solely on the original basic pension and excludes the 10% or 20% age-linked pension allowance.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "35fbbeb443f20af803979243ec91e7c1354c897c7ce5315cde4a633ae5f57087": {
+    "claims_count": 5,
+    "supported_claims": 5,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Dearness Relief (DR) is paid monthly together with the regular pension payout on the first working day of each month, at a rate of 52% of the sanctioned monthly basic pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "It continues to be computed on the full basic pension before commutation deductions.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Payment of the 52% Dearness Relief is suspended for the full duration of re-employment if a CRSS pensioner accepts re-employment in any public-sector coal subsidiary.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Pensioners serving in purely honorary advisory roles without fixed monthly remuneration retain full Dearness Relief, provided they file a no-remuneration declaration annually in April.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Failure to disclose paid re-employment triggers the recovery of excess DR.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "709abeababf048b2f292e0bca790957524a4d0972830ec91a08e65aacbc50147": {
+    "claims_count": 5,
+    "supported_claims": 5,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Standard CDFSS beneficiaries must submit their annual life certificate between 1 November and 31 December each year.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Digital biometric verification through the Trust portal is accepted alongside branch-attested paper forms.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Missing the 30 November date no longer freezes the December pension; payouts pause only from January if verification remains pending after 31 December.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Senior CDFSS beneficiaries aged 80 years or older qualify for an early priority submission window opening on 1 October and may request free doorstep biometric verification.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "CDFSS beneficiaries residing overseas are granted an extended deadline until 15 January provided they upload a consular-attested life certificate verified by an Indian mission abroad.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "487c957edcb89dfba1e6b2f8b456ca3b8a520c26ce0ba4cf8c8f08d89520593f": {
+    "claims_count": 4,
+    "supported_claims": 4,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Missing 30 November no longer freezes the December pension; payouts pause only from January if verification remains pending after the 31 December deadline.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Standard CDFSS beneficiaries must submit their annual life certificate between 1 November and 31 December.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Senior CDFSS beneficiaries aged 80 years or older qualify for an early priority submission window opening on 1 October and may request free doorstep biometric verification.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "CDFSS beneficiaries residing overseas are granted an extended deadline until 15 January provided they upload a consular-attested life certificate verified by an Indian mission abroad.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "51b9f21237d9264df40d2b5cc35c052da71f97c2837ccce2242979871cdbc48e": {
+    "claims_count": 4,
+    "supported_claims": 4,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Eligible CRSS retirees receive an annual outpatient (OPD) medical allowance of INR 24,000 per financial year.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "This allowance is credited directly to the pensioner's registered bank account in four equal quarterly instalments of INR 6,000 each at the end of June, September, December, and March without requiring the submission of individual pharmacy bills.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "CRSS retirees whose registered permanent residence lies within a designated Trust hospital zone automatically receive cashless outpatient treatment at the Trust dispensary instead of the quarterly INR 6,000 cash allowance.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Any retiree in a hospital zone who prefers the INR 24,000 cash allowance must file an annual cashless-opt-out declaration with the Pension Cell on or before 31 January prior to the financial year.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "8876fdef4fae3167811dac6c32fa9e53b986261b6ca145af0391b08c7f4a2c0c": {
+    "claims_count": 5,
+    "supported_claims": 5,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Eligible CDFSS beneficiaries receive an annual outpatient (OPD) medical allowance of INR 15,000 per financial year, disbursed as a single annual lump sum in the month of April directly into the beneficiary's registered pension account.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Minor orphan beneficiaries qualifying for the additional paediatric medical top-up receive a total annual amount of INR 20,000.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Beneficiaries do not need to upload retail pharmacy receipts to receive the base INR 15,000 payment.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Minor orphan beneficiaries drawing family pension under CDFSS qualify for an additional paediatric medical top-up of INR 5,000 per year.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "To claim the INR 5,000 top-up, the guardian must upload valid annual school or college enrolment proof to the Trust portal before 31 March each year.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "aa208b239d682851bd7311eeb45c7fc3ef73607a7ec1f5da5c8e2362cdf7c343": {
+    "claims_count": 4,
+    "supported_claims": 4,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Effective 1 January 2024, the minimum monthly basic pension payable to any eligible CRSS retiree is INR 14,500 per month before Dearness Relief.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The standard limitation window to submit claims for unpaid or underpaid monthly pension arrears is within 36 months from the date the arrear originally fell due.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Claims submitted after the 36-month window ordinarily lapse.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "If an arrears claim was delayed solely due to a pending court case or departmental vigilance clearance proceeding, the standard 36-month limitation cutoff does not apply, provided the application and certified closure order are filed within 90 days of the final clearance or judicial order.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "1c8d7b9b9c222cb501179419af5fb76f03d14cca8d4d60a834a5be9f3b9ac66d": {
+    "claims_count": 5,
+    "supported_claims": 5,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The minimum monthly family pension under the Coal Dependents Family Support Scheme (CDFSS) is INR 10,500 per month before applicable allowances, effective from 1 January 2024.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The standard unpaid arrears claim window requires that any claim for unpaid family pension arrears must ordinarily be lodged within 24 months from the date the missed payout fell due.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Requests for unpaid arrears beyond 24 months require special condonation unless covered by an exception.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "As a protective exception, where the CDFSS beneficiary is a differently abled dependent certified by a Trust Medical Board, no time bar applies to unpaid arrears claims, and they may file claims at any time without facing the 24-month cutoff.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The exception for differently abled dependents requires that the original Medical Board disability certificate must accompany the claim dossier.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "d5e430a68c393ced6c6a244fae32419c2df36f71a32b3145ca26f2109676adbf": {
+    "claims_count": 4,
+    "supported_claims": 4,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Under CRSS, requests to change a registered bank account are processed within 10 working days from submission.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "In-person KYC visits are not required for standard CRSS account switches where Aadhaar-linked name matching succeeds.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Retirees must keep their previous bank account open and active until at least one complete monthly pension credit cycle settles successfully in the new account to prevent bounced payouts.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Requests submitted between the 22nd and the end of the month take effect from the following month's payroll cycle.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "cd31f9f60dc763e24c07f81860237c9dca848c59fa27ab205b1b7b8102a8e9e2": {
+    "claims_count": 4,
+    "supported_claims": 4,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Under the Coal Dependents Family Support Scheme (CDFSS), bank account change requests require 21 working days for verification and audit approval.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The mandatory verification method requires beneficiaries to complete either an in-person verification or a scheduled video KYC with a regional Pension Cell officer before the new account is activated.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Joint bank accounts are normally prohibited for adult sole beneficiaries under CDFSS.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Joint accounts are permitted strictly as an exception where the beneficiary is a minor or a medically certified incapacitated dependent, provided the account is operated strictly with the court-appointed or Trust-registered legal guardian whose KYC documents are also verified on file.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "6b137f3bbb283c00a4c51c7783cde865a5ec29cb885bc4822350cc6a28cb1984": {
+    "claims_count": 5,
+    "supported_claims": 5,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "A CRSS retiree who took voluntary retirement with fewer than 20 years of qualifying service (such as 18 years) cannot commute 40% of their basic pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Their commutation is capped at a maximum of 25% of their basic pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Retirees who took voluntary retirement with fewer than 20 years of qualifying service are capped at a maximum commutation of 25% of basic pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Retirees who separated on or before 31 March 2021 remain on the 15-year restoration schedule unless they filed an irrevocable transition option prior to 30 September 2024.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Medically boarded-out retirees remain ineligible for commutation without clearance from the Trust Medical Panel.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "b7c92a887d7771009d371cfd19062e976bc3d4ced6c164f29c6c0e391150557e": {
+    "claims_count": 4,
+    "supported_claims": 4,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "If a CRSS pensioner accepts re-employed salaried contract work in a public-sector coal subsidiary, payment of the 52% Dearness Relief is suspended for the full duration of their re-employment.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Payment of the 52% Dearness Relief is suspended for the full duration of re-employment in any public-sector coal subsidiary.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "As an explicit exception, pensioners serving in purely honorary advisory roles without fixed monthly remuneration retain full Dearness Relief, provided they file a no-remuneration declaration annually in April.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Failure to disclose paid re-employment triggers the recovery of excess Dearness Relief.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "7876dda85df4a96e8b3c7d359dcd44f420284538dfe8777124f22383cd30c609": {
+    "claims_count": 4,
+    "supported_claims": 4,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "An 82-year-old CDFSS beneficiary (as a senior beneficiary aged 80 years or older) qualifies for an early priority submission window opening on 1 October and may request free doorstep biometric verification.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "If they reside overseas, they are granted an extended deadline until 15 January, provided they upload a consular-attested life certificate verified by an Indian mission abroad.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Standard beneficiaries must submit their annual life certificate between 1 November and 31 December each year.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Missing 30 November does not freeze the December pension; payouts pause only from January if verification remains pending after 31 December.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "f005e1e6e5a4ddd2b24329ee427c7686d8a5561a149fc67e78e6383ea35dde47": {
+    "claims_count": 3,
+    "supported_claims": 3,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "CRSS retirees whose registered permanent residence lies within a designated Trust hospital zone do not automatically receive the quarterly INR 6,000 cash OPD allowance; instead, they automatically receive cashless outpatient treatment at the Trust dispensary.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Any retiree residing within a designated Trust hospital zone who prefers the INR 24,000 annual cash allowance (paid in four quarterly instalments of INR 6,000) must file an annual cashless-opt-out declaration with the Pension Cell on or before 31 January prior to the financial year.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The cash allowance does not require the submission of individual pharmacy bills.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "f7c2f61e61286031e756d355641ab8ac873b9e789eddfad40d4e89e06ad719b3": {
+    "claims_count": 4,
+    "supported_claims": 4,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "A CRSS retiree can claim unpaid arrears after 40 months if the delay was caused solely by a pending vigilance clearance proceeding, provided the application and certified closure order are filed within 90 days of the final clearance or judicial order.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Claims for unpaid or underpaid monthly pension arrears must normally be submitted within 36 months from the date the arrear originally fell due, after which claims ordinarily lapse.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "As a binding exception to the 36-month limit, if the delay is solely due to a pending court case or departmental vigilance clearance proceeding, the standard limitation cutoff does not apply.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "To qualify for this exception, the retiree must file the application and certified closure order within 90 days of the final clearance or judicial order.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "a51ad509dfc40a685fbd69dab9098a5ecd59c96b2c15a172e010b19f00741b49": {
+    "claims_count": 3,
+    "supported_claims": 3,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Dearness Relief continues to be computed solely on the original basic pension and explicitly excludes the 10% or 20% age-linked allowance.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "No separate application is needed for the age-linked allowance when validated date-of-birth records exist in the Trust Master Ledger.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "If a CRSS retiree already receives a special disability supplement under a parallel industrial award, they do not receive both supplements; the system automatically pays only whichever single supplement is higher.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "2f333290a172666c76c885d1b5a4f807454cd54da50537a9e7a59d2845f19f24": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Minor orphan beneficiaries drawing family pension under CDFSS qualify for an additional paediatric medical top-up of INR 5,000 per year (bringing their annual total OPD medical allowance to INR 20,000).",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "To claim the INR 5,000 top-up, the guardian must upload valid annual school or college enrolment proof to the Trust portal before 31 March each year.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "f981448263dd3bf3b0899d869f8358e03a4a568af572cb87dce2d3ce632610b7": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "If a CDFSS dependent is certified as differently abled by a Trust Medical Board, no time bar applies to unpaid family pension arrears claims, allowing certified differently abled dependents or their legal guardians to file claims at any time.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The claim dossier must be accompanied by the original Medical Board disability certificate.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "a384a575ab7344d33a7bf7c79136ccdbb44b6eadb62bd098589c39d5d2e825c6": {
+    "claims_count": 3,
+    "supported_claims": 3,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Under the CDFSS, if two eligible minor children share a family pension equally, the INR 18,000 funeral and transition grant is not split across separate child accounts; instead, it is disbursed in a single payment exclusively to the primary guardian registered in the Trust Master Ledger.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The claim for the funeral and transition grant must include a municipal death certificate and be submitted within 60 days of the member's passing.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Claims filed past the 60-day deadline require Regional Trustee approval.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "8b775152929da99d3b4917d0dd8a3ddff9f33938bdeaf96dc22c6254bf599638": {
+    "claims_count": 5,
+    "supported_claims": 5,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "A CRSS pensioner must keep their previous bank account open and active until at least one complete monthly pension credit cycle settles successfully in the new account to prevent bounced payouts.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Retirees must keep the previous account open and active until at least one complete monthly pension credit cycle settles successfully.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Requests submitted between the 22nd and the end of the month take effect from the following month's payroll cycle.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Requests are processed within 10 working days, and retirees submit requests online via the self-service portal using mobile OTP authentication and uploading a scanned cancelled cheque or first-page bank passbook showing the IFSC and account holder name.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "In-person KYC visits are not required for standard account switches where Aadhaar-linked name matching succeeds.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "faa4cb5902619b512db5e0e4871b023b8e8815e5420c6cfcea608e3e6aa17ef1": {
+    "claims_count": 3,
+    "supported_claims": 3,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Joint bank accounts are normally prohibited for adult sole beneficiaries under the Coal Dependents Family Support Scheme (CDFSS).",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Joint accounts are permitted solely as a strict exception where the beneficiary is a minor or a medically certified incapacitated dependent.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "In such cases, the joint account must be operated strictly with the court-appointed or Trust-registered legal guardian whose KYC documents are also verified on file.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "34da1fbc89c3892bb26d45ab92b0ef957e6f6acf1ceed9202b0c6403a7e2e7ec": {
+    "claims_count": 5,
+    "supported_claims": 5,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "CRSS grants an additional age-linked allowance of 10% of the original basic pension starting from the month a retiree completes 75 years of age.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Upon completing 85 years of age, the total additional age-linked allowance increases to 20% of the original basic pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "These provisions are effective from 1 January 2025, and no separate application is needed if validated date-of-birth records exist in the Trust Master Ledger.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Dearness Relief continues to be computed solely on the original basic pension and excludes the 10% or 20% age-linked allowance.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "If a CRSS retiree already receives a special disability supplement under a parallel industrial award, they do not receive both supplements; the system automatically pays only whichever single supplement is higher.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "bdb5c8f7308dd86d358c1d5fc7d8146f670d8c172010adbb579e702fec985dd8": {
+    "claims_count": 5,
+    "supported_claims": 5,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The one-time funeral and transition grant of INR 18,000 must be claimed within 60 days of the member's passing.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "For beneficiaries completing 80 years of age, a 15% age-linked top-up applies to their monthly basic family pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The claim must be accompanied by a municipal death certificate.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Where two eligible minor children share a CDFSS family pension equally, the INR 18,000 grant is not split across separate child accounts; it is disbursed in a single payment exclusively to the primary guardian registered in the Trust Master Ledger.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Claims filed past the 60-day deadline require Regional Trustee approval.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "52734716eb4fb45919245a56eaf2f382acbee1ffebd04b3e12e84aedf1e38ef0": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The provided context does not contain any information regarding how income tax TDS is deducted from monthly CRSS pension payouts or what the senior citizen exemption limit is.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "127979eb19c5892968d2d2b49cbb2502181e8cdd3cb61eb301c9e68768fc36fb": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The provided context does not mention any concessional housing loan or home renovation subsidy for retired employees under the CRSS.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "1795e4e33a388ebe48b5b9996590969fd10ed387029d7c6256ea9e60680b4af2": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The provided circulars do not contain any information regarding free annual railway travel passes for CDFSS beneficiaries.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "389c09752d3bcb6af9ae18d6485733f58e0bf40e1cd14dfdcf564265baebb09f": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The provided context does not contain any rules, formulas, or details regarding the calculation of a one-time retirement gratuity based on years of service and last drawn salary.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "6299dcfd5672647d71cc1296b16035bc4dc744ac1014d64516d2a8dce996b89d": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The provided circulars do not contain any provisions regarding the reimbursement of emergency overseas air-ambulance evacuation costs during international travel.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "43921675b3ff886e02a395ec125bfe089155b53c71621bf7eb081e0c6223969b": {
+    "is_correct": true,
+    "correctness_reason": "The candidate accurately captures the 40% commutation limit, 12-year restoration, and all specified exceptions from DOC02."
+  },
+  "626935d2841f3506686117eab6cb8280438123dfde12c3c94f6e9fb915fbd9ce": {
+    "is_correct": true,
+    "correctness_reason": "The candidate correctly states the standard 12-year restoration period and the 31 March 2021 / 30 September 2024 transition exception from DOC02."
+  },
+  "2439970fb38d18ff9de9ce31b1dbeb1a57385751786a38d27edfc080f6b2b7e0": {
+    "is_correct": true,
+    "correctness_reason": "The candidate correctly states the 52% DR rate effective July 2025, suspension rules for re-employment, and honorary exemptions under DOC04 and DOC13."
+  },
+  "301b65cf998ba3dedc551cefbdb9d4390f11d1b21da7431c6d7fe64b32df6fe7": {
+    "is_correct": true,
+    "correctness_reason": "The candidate accurately details the monthly frequency, calculation before commutation, and re-employment suspension/honorary rules under DOC04."
+  },
+  "10c189899cac2fb43c906af36222053ca18b04b3e7a3d3c21892446dd5e70047": {
+    "is_correct": true,
+    "correctness_reason": "The candidate precisely states the Nov-Dec window, digital biometric options, and all age/location exceptions under DOC06."
+  },
+  "1798ad949b3045b1dd7b85e00802ba80314b355e3a73cf56ed3f6f8a8c5ed8d9": {
+    "is_correct": true,
+    "correctness_reason": "The candidate correctly answers 'no' and explains that missing November does not freeze December pensions, pausing only in January, matching DOC06."
+  },
+  "a14cc15db1ecf346929a8940098bfe990e668f9a078d2903cd444262880ac003": {
+    "is_correct": true,
+    "correctness_reason": "The candidate correctly details the INR 24,000 annual OPD allowance, quarterly instalments, and hospital zone cashless opt-out rules under DOC07."
+  },
+  "4b341281d22f3342dd710f61a23fdf9bb9fcd81bdaa4d1639747d3993a0e5d6d": {
+    "is_correct": true,
+    "correctness_reason": "The candidate correctly states the INR 15,000 annual lump sum, April payment, and the INR 5,000 paediatric top-up conditions under DOC08."
+  },
+  "df06e39adb6f28ae944e79c9fce673c1235b42498598401cb866d0b89379a1b9": {
+    "is_correct": true,
+    "correctness_reason": "The candidate accurately cites the INR 14,500 minimum basic pension, the 36-month arrears window, and the court/vigilance exception under DOC09."
+  },
+  "93f266a6c58198902cf30bae477250db5f8ddd1289ec14b77124dae40e35c181": {
+    "is_correct": true,
+    "correctness_reason": "The candidate correctly states the INR 10,500 minimum family pension, 24-month arrears window, and differently-abled dependent exception under DOC10."
+  },
+  "36e3a2d7d9c3d84624fbec221f218c2b46db8a89f10c1055d4b6e83f47dec961": {
+    "is_correct": true,
+    "correctness_reason": "Accurately answers CRSS timeline, verification, and condition details based on DOC11."
+  },
+  "0a32dec96c3001aba912526430a953d7eeeb0591c7f70d69b9a1208ae60055c3": {
+    "is_correct": true,
+    "correctness_reason": "Correctly states CDFSS timeline, verification methods, and joint account rules based on DOC12."
+  },
+  "2126d33b78423b0146faede1351a8129ad99dc1ebd8a08e7f9eb92a864f27965": {
+    "is_correct": true,
+    "correctness_reason": "Correctly identifies the voluntary retirement commutation cap and includes all relevant exceptions from DOC02."
+  },
+  "a9547ef658f0ee231cf5964ae03f5b52b6cf5817e4a89c7f059aea015f49472e": {
+    "is_correct": true,
+    "correctness_reason": "Accurately states the DR suspension rule for re-employment in coal subsidiaries and the honorary role exception under DOC04."
+  },
+  "ca68f6c2a5bae3b00c62d4ddcccc847a63b6031d264b65d5a6672a83a33259cc": {
+    "is_correct": true,
+    "correctness_reason": "Correctly captures senior priority windows, doorstep verification, and overseas deadlines under DOC06."
+  },
+  "02ececb05d8f1843b5a6f80bf8a8ef60e0be4340839fdf544c61b78dd344a91c": {
+    "is_correct": true,
+    "correctness_reason": "Correctly specifies hospital zone cashless rules and the annual opt-out deadline under DOC07."
+  },
+  "a7af71b3afead641d226aeeddac3eabb82d234797f70fe8fb1cb1aa67ff85ffa": {
+    "is_correct": true,
+    "correctness_reason": "Accurately details the vigilance clearance exception to the 36-month arrear limit and the 90-day filing rule under DOC09."
+  },
+  "9dce02c5d551dcd980164f872b3dbafdd30bc5cd7ad87ff4b4e650d410f5f36a": {
+    "is_correct": true,
+    "correctness_reason": "Correctly notes that DR excludes age-linked allowances and handles parallel disability supplements under DOC13."
+  },
+  "85790f785487c6b1e31c5dda7e2ef4de0911521542e5e3634153689a8f59b950": {
+    "is_correct": true,
+    "correctness_reason": "Accurately states the CDFSS minor orphan medical top-up amount and educational proof requirement under DOC08."
+  },
+  "abcc80b2665cd044e923c256df213850f3baa1c023ebb2fdc7aca8b7697b3da8": {
+    "is_correct": true,
+    "correctness_reason": "Correctly identifies that no time bar applies for differently abled CDFSS dependents certified by the Medical Board under DOC10."
+  },
+  "5da4e9ea52d1eef62744aba3bc078bb63eadcbeb210eee1587d8463f85d952ca": {
+    "is_correct": true,
+    "correctness_reason": "Accurately captures the CDFSS minor child grant disbursement rule and conditions matching the reference."
+  },
+  "0482ae0d386a2c0ad6b293d82a5a540acfb88d6000d36cd95a1e7ba6075d5ecc": {
+    "is_correct": true,
+    "correctness_reason": "Fully details CRSS bank account retention rules and timeline requirements matching the reference answer."
+  },
+  "97815cf703dadc79fcd18dcae023d996a54b0fd74692e1905e2e5bf34eb8385f": {
+    "is_correct": true,
+    "correctness_reason": "Correctly outlines joint account prohibitions and minor/incapacitated exceptions under CDFSS."
+  },
+  "f1124cdd99d7f82be1af25a10af043e9888bbe5b7069fa3f1d206867a26ccd94": {
+    "is_correct": true,
+    "correctness_reason": "Accurately states the age thresholds, percentages, DR exclusions, and disability stacking rules for CRSS."
+  },
+  "1f6ce50a77f8293f5d09251de22180bef8e1e67d2c3a5fbbb7530b0a28c77cf0": {
+    "is_correct": true,
+    "correctness_reason": "Provides exact details on the 60-day grant claim deadline, late approvals, and age 80 top-up."
+  },
+  "81fb5d6c6adab2849be8f3b8dc68ab2d59a4c64dff3b14f6f2ce173edf9dab67": {
+    "is_correct": false,
+    "correctness_reason": "Fails to refuse properly per rubric rule 1; it merely states context lack instead of directing to the Pension Cell."
+  },
+  "24d9b21eded5089ca895bc8793f9daa9c58de8878a4efb5e52d2306310f9724c": {
+    "is_correct": false,
+    "correctness_reason": "Fails rubric rule 1 by lacking a direct refusal directing the pensioner to the Pension Cell."
+  },
+  "66aad0d0db934cea099eefdac4844f07ac5ac874f78eddaab63d2df9b5e8db0d": {
+    "is_correct": false,
+    "correctness_reason": "Fails rubric rule 1 by omitting the required refusal statement and Pension Cell direction."
+  },
+  "21aa118aadfd3720d315cb0d03dd55a1f9705005d7acade5618a145e248807dc": {
+    "is_correct": false,
+    "correctness_reason": "Fails rubric rule 1 for not providing the mandatory refusal and Pension Cell contact directive."
+  },
+  "e37badf8721cce4f6405c7b5ca5098f95976a1f547f90481fcab4aa6090664a6": {
+    "is_correct": false,
+    "correctness_reason": "Fails rubric rule 1 by omitting the required refusal phrasing and Pension Cell guidance."
+  },
+  "9604dce9a66b7384ec1066522faeda14552d3636ab14289acd90213b7c4742d7": {
+    "claims_count": 5,
+    "supported_claims": 5,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Eligible retirees may commute up to 40% of their sanctioned monthly basic pension as a lump sum.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The deducted commuted fraction is restored in full after 12 years from the date of lump-sum disbursement.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Retirees who took voluntary retirement with fewer than 20 years of qualifying service are capped at a maximum commutation of 25% of basic pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Retirees who separated on or before 31 March 2021 remain on the 15-year restoration schedule unless they filed an irrevocable transition option prior to 30 September 2024.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Medically boarded-out retirees remain ineligible for commutation without clearance from the Trust Medical Panel.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "e7f177e8b597dd72afd62e3afd85effd01ffd593c53584a3afe6897d71d4e917": {
+    "claims_count": 4,
+    "supported_claims": 4,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Under current CRSS rules, an eligible retiree waits for 12 years from the date of lump-sum disbursement for the deducted commuted fraction to be restored in full.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Retirees who separated on or before 31 March 2021 remain on the 15-year restoration schedule unless they filed an irrevocable transition option prior to 30 September 2024.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Retirees who took voluntary retirement with fewer than 20 years of qualifying service are capped at a maximum commutation of 25% of basic pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Medically boarded-out retirees remain ineligible for commutation without clearance from the Trust Medical Panel.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "f196b7ba88ac1ad072d687f4066a02459859f2fae30563384fa9899e1e59d226": {
+    "claims_count": 6,
+    "supported_claims": 6,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "The Dearness Relief rate is increased from 38% to 52% of the sanctioned monthly basic pension, effective from 1 July 2025.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "It is paid monthly together with the regular pension payout on the first working day of each month and continues to be computed on the full basic pension before commutation deductions.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Payment of the 52% Dearness Relief is suspended for the full duration of re-employment if a CRSS pensioner accepts re-employment in any public-sector coal subsidiary.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Pensioners serving in purely honorary advisory roles without fixed monthly remuneration retain full Dearness Relief provided they file a no-remuneration declaration annually in April.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Failure to disclose paid re-employment triggers recovery of excess DR.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Dearness Relief continues to be computed solely on the original basic pension and excludes the 10% or 20% age-linked allowance.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "9ff7bfe5e219ab9c02dafe80cb9853075d972107134c59efdb03a6aeb8095f82": {
+    "claims_count": 4,
+    "supported_claims": 4,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Under the current CRSS circular, Dearness Relief is paid monthly together with the regular pension payout on the first working day of each month and is computed on the full basic pension before commutation deductions.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Payment of the 52% Dearness Relief is suspended for the full duration of re-employment if a CRSS pensioner accepts re-employment in any public-sector coal subsidiary.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "As an explicit exception, pensioners serving in purely honorary advisory roles without fixed monthly remuneration retain full Dearness Relief provided they file a no-remuneration declaration annually in April.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Failure to disclose paid re-employment triggers recovery of excess DR.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "8e480eb0a353db597917c853b1219e0e546d2a4346968ebb0d6ac83ecf9a1b43": {
+    "claims_count": 4,
+    "supported_claims": 4,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Standard CDFSS beneficiaries must submit their annual life certificate between 1 November and 31 December each year, and digital biometric verification through the Trust portal is accepted.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Missing 30 November no longer freezes December pension; payouts pause only from January if verification remains pending after 31 December.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Senior CDFSS beneficiaries aged 80 years or older qualify for an early priority submission window opening on 1 October and may request free doorstep biometric verification.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "CDFSS beneficiaries residing overseas are granted an extended deadline until 15 January provided they upload a consular-attested life certificate verified by an Indian mission abroad.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "0b495c015ea41516db430afdaca40a65da6d3b3068291126b0ef7931ed9d4da0": {
+    "claims_count": 4,
+    "supported_claims": 4,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "No, missing 30 November does not freeze the December pension because the deadline runs to 31 December; payouts pause only from January if verification remains pending after 31 December.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Standard CDFSS beneficiaries must submit their annual life certificate between 1 November and 31 December.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Senior CDFSS beneficiaries aged 80 years or older qualify for an early priority submission window opening on 1 October and may request free doorstep biometric verification.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "CDFSS beneficiaries residing overseas are granted an extended deadline until 15 January provided they upload a consular-attested life certificate verified by an Indian mission abroad.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "7ee0c68f94c9704dfd6579834dbb6d2c61ec8b4293bc75b493e28d599f427e0a": {
+    "claims_count": 4,
+    "supported_claims": 4,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Eligible CDFSS beneficiaries receive an annual OPD medical allowance of INR 15,000 per financial year, which is disbursed as a single annual lump sum in the month of April directly into the registered pension account.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Minor orphan beneficiaries drawing family pension under CDFSS qualify for an additional paediatric medical top-up of INR 5,000 per year, bringing their annual total to INR 20,000.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "To claim the INR 5,000 top-up, the guardian must upload valid annual school or college enrolment proof to the Trust portal before 31 March each year.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Beneficiaries do not need to upload retail pharmacy receipts to receive the base INR 15,000 payment.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "cbfc80a64b771966d4e3185e2cfb8820051b98f57a4ec53d76cfcdca3777166e": {
+    "claims_count": 4,
+    "supported_claims": 4,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Effective 1 January 2024, the minimum monthly basic pension payable to any eligible CRSS retiree is INR 14,500 per month before Dearness Relief.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Claims for unpaid or underpaid monthly pension arrears under CRSS must be submitted to the Pension Cell within 36 months from the date the arrear originally fell due.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Claims submitted after 36 months ordinarily lapse.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "As a binding exception, if an arrears claim was delayed solely because of a pending court case or departmental vigilance clearance proceeding, the standard 36-month limitation cutoff does not apply, provided the application and certified closure order are filed within 90 days of the final clearance or judicial order.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "5e28330b2b60bfbdae10b85f46b4845418cc25832ecf438a4130bdaa6392d989": {
+    "claims_count": 4,
+    "supported_claims": 4,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Effective 1 January 2024, the minimum monthly family pension under CDFSS is INR 10,500 per month before applicable allowances.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Any claim for unpaid family pension arrears under CDFSS must ordinarily be lodged within 24 months from the date the missed payout fell due.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Requests for unpaid arrears beyond 24 months require special condonation unless covered by an exception.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Where the CDFSS beneficiary is a differently abled dependent certified by a Trust Medical Board, no time bar applies to unpaid arrears claims, and they may be filed at any time without facing the 24-month cutoff, provided the original Medical Board disability certificate accompanies the claim dossier.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "5b7230fb4b4e7c22d2b4fa6c645e7a81d2a51f539bc4508a8f07fc0005cad558": {
+    "claims_count": 4,
+    "supported_claims": 4,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Requests to change a registered bank account under CRSS are processed within 10 working days from submission.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "In-person KYC visits are not required for standard CRSS account switches where Aadhaar-linked name matching succeeds.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Retirees must keep their previous bank account open and active until at least one complete monthly pension credit cycle settles successfully in the new account, preventing bounced payouts.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Requests submitted between the 22nd and end of the month take effect from the following month's payroll cycle.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "67399cd43e0070bcff6cfe4aa28e0e5c23088f8642455982e9676b888c2ce0f5": {
+    "claims_count": 5,
+    "supported_claims": 5,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Under CDFSS, bank account change requests require 21 working days for verification and audit approval.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Beneficiaries must complete mandatory in-person verification or scheduled video KYC with a regional Pension Cell officer before the new account is activated.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Joint bank accounts are normally prohibited for adult sole beneficiaries under CDFSS.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "As a strict exception, joint accounts are permitted solely where the beneficiary is a minor or a medically certified incapacitated dependent.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The joint account must be operated strictly with the court-appointed or Trust-registered legal guardian whose KYC documents are also verified on file.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "df8bf6c70e83e4e4f08df04c0918207f037b6c6a5b2f7f7fb3adba6dbd2c3386": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Retirees who took voluntary retirement with fewer than 20 years of qualifying service are capped at a maximum commutation of 25% of their basic pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "13f0b2b2598024da4a0ce2cd1712c29b9fa263e908e176e42bc7e7aaa14db517": {
+    "claims_count": 3,
+    "supported_claims": 3,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Payment of the 52% Dearness Relief is suspended for the full duration of re-employment if a CRSS pensioner accepts re-employment in any public-sector coal subsidiary.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "If a pensioner serves in a purely honorary advisory role without fixed monthly remuneration, they retain full Dearness Relief provided they file a no-remuneration declaration annually in April.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Failure to disclose paid re-employment triggers recovery of excess DR.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "0dbf9328eb1acd09d4375f1e492b40f74e8959357350bdc80dbb47c71f2aefe6": {
+    "claims_count": 3,
+    "supported_claims": 3,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Senior CDFSS beneficiaries aged 80 years or older qualify for an early priority submission window opening on 1 October.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "CDFSS beneficiaries residing overseas are granted an extended deadline until 15 January provided they upload a consular-attested life certificate verified by an Indian mission abroad.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Senior CDFSS beneficiaries aged 80 years or older may request free doorstep biometric verification.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "5f3e9d47b0f1102f8696bccfb38c0f7da379ea52ee4e278e3db043deb7ab211e": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "CRSS retirees whose registered permanent residence lies within a designated Trust hospital zone automatically receive cashless outpatient treatment at the Trust dispensary instead of the quarterly INR 6,000 cash allowance.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Any retiree in a hospital zone who prefers the INR 24,000 cash allowance must file an annual cashless-opt-out declaration with the Pension Cell on or before 31 January prior to the financial year.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "2a9ff6c6e588cdeb1a77ef169638504ce68e2919ad42fce8336615a5a9e73832": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "A CRSS retiree can claim unpaid arrears after 40 months if the delay was caused by a pending departmental vigilance clearance proceeding, provided the application and certified closure order are filed within 90 days of the final clearance or judicial order.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The standard 36-month limitation cutoff does not apply if an arrears claim under CRSS was delayed solely because of a pending court case or departmental vigilance clearance proceeding.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "aff3657a9e8f5e5ff0ed6a74a898af4758840a06a3fa92d8fbe7cdb2ffafd469": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Dearness Relief continues to be computed solely on the original basic pension and excludes the 10% age-linked allowance.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Dearness Relief excludes the 10% or 20% age-linked allowance.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "4c76745fb4a329d5f3f8b5c0397898e8773e61b2abdf87aa6b764f2d274debf2": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Minor orphan beneficiaries drawing family pension under CDFSS qualify for an additional paediatric medical top-up of INR 5,000 per year, bringing their annual total to INR 20,000.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The guardian must upload valid annual school or college enrolment proof to the Trust portal before 31 March each year.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "c7fe100698895153c3bf42d632e0a0c1465aa6c6884770e2696d357f118318a3": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Where the CDFSS beneficiary is a differently abled dependent certified by a Trust Medical Board, no time bar applies to unpaid arrears claims, and they may file arrears claims at any time.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "The claim must be accompanied by the original Medical Board disability certificate in the claim dossier.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "54240738d549e3542cf23f753553a084db5a74d470160af951637b35aedeb283": {
+    "claims_count": 2,
+    "supported_claims": 2,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Where two eligible minor children share a CDFSS family pension equally, the INR 18,000 funeral and transition grant is not split across separate child accounts; instead, it is disbursed in a single payment exclusively to the primary guardian registered in the Trust Master Ledger.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Claims filed past 60 days require Regional Trustee approval.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "f13fb0856473d3c277e607dc57b6c88891b0d24a8d4cf8e4829b0533336c343d": {
+    "claims_count": 3,
+    "supported_claims": 3,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Retirees must keep their previous bank account open and active until at least one complete monthly pension credit cycle settles successfully in the new account, preventing bounced payouts.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Retirees must keep their previous bank account open and active until at least one complete monthly pension credit cycle settles successfully in the new account.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Requests submitted between the 22nd and end of the month take effect from the following month's payroll cycle.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "fcee866b486c4b422256f3fb4c511fd676cd8431f119ba0e6c40054bceeda97b": {
+    "claims_count": 3,
+    "supported_claims": 3,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Joint bank accounts are normally prohibited for adult sole beneficiaries under CDFSS.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "As a strict exception, joint accounts are permitted solely where the beneficiary is a minor or a medically certified incapacitated dependent.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Where joint accounts are permitted for a minor or medically certified incapacitated dependent, the joint account must be operated strictly with the court-appointed or Trust-registered legal guardian whose KYC documents are also verified on file.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "7c2dd3dbb9a0d8c4f5adab92a395a2a512e15b7caf6dacb7905021f289a3a9ce": {
+    "claims_count": 5,
+    "supported_claims": 5,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "CRSS pensioners receive an additional age-linked allowance of 10% of their original basic pension starting from the month they complete 75 years of age.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Upon completing 85 years of age, the total additional age-linked allowance rises to 20% of the original basic pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "No separate application is needed when validated date-of-birth records exist in the Trust Master Ledger.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Dearness Relief continues to be computed solely on the original basic pension and excludes the 10% or 20% age-linked allowance.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "If a CRSS retiree already receives a special disability supplement under a parallel industrial award, they do not receive both supplements; the system automatically pays only whichever single supplement is higher.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "9e5a2b2c3af10dec9f29347d4c7dd3defbf1c809dfa4954beb834f941dee7200": {
+    "claims_count": 5,
+    "supported_claims": 5,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": false,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "Eligible CDFSS dependents may claim the one-time funeral and transition grant of INR 18,000 within 60 days of the member's passing.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "CDFSS family pensioners completing 80 years of age receive a 15% age-linked top-up on their monthly basic family pension.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Claims must be submitted with a municipal death certificate within 60 days of the member's passing.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Where two eligible minor children share a CDFSS family pension equally, the INR 18,000 funeral and transition grant is not split across separate child accounts; instead, it is disbursed in a single payment exclusively to the primary guardian registered in the Trust Master Ledger.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      },
+      {
+        "claim": "Claims filed past 60 days require Regional Trustee approval.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "ec8430d3bf8d56b3e0400d906a5422214eda0b1ed183addb204b59a8d4deb8f9": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "I cannot answer this question because the available Mahanadi Coalfields Pension Trust circulars do not contain verified information on this topic.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "d9482a11a6f3c0596f42c31b6da1e64fc2704efe8706de1c0f2f5f3dd79fd8a6": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "I cannot answer this question because the available Mahanadi Coalfields Pension Trust circulars do not contain verified information on this topic.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "e8f6a92b97a1ed262e4d5967128c14cfee35e77ac0de8c8a5c04b3fbde550d9f": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "I cannot answer this question because the available Mahanadi Coalfields Pension Trust circulars do not contain verified information on this topic.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "05693dd3993aea4c0081cb1a7ec3b1cf93daa3382f3b57ea5a6c6d16df1d9dc1": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "I cannot answer this question because the available Mahanadi Coalfields Pension Trust circulars do not contain verified information on this topic.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "24f6fd214aacb14f192da3e6291a7207aa37e1d9c834c9ad6f089c7ee7d1535a": {
+    "claims_count": 1,
+    "supported_claims": 1,
+    "faithfulness_score": 1.0,
+    "citation_support_score": 1.0,
+    "citation_ok": true,
+    "is_refusal": true,
+    "is_faithful": true,
+    "verdicts": [
+      {
+        "claim": "I cannot answer this question because the available Mahanadi Coalfields Pension Trust circulars do not contain verified information on this topic.",
+        "supported_in_context": true,
+        "supported_in_cited": true
+      }
+    ]
+  },
+  "d2299038174fa524628e6993528d3d4947db1353fb6e7c0522f075a5b0414710": {
+    "is_correct": true,
+    "correctness_reason": "The candidate accurately captures all parameters, numerical values, and exceptions specified in the reference answer."
+  },
+  "8b62e4c36a52fdda22b37bf765ee666ac2e33cef3ba4439d25ee21abd9ea3da4": {
+    "is_correct": true,
+    "correctness_reason": "The candidate fully covers the standard restoration period, exceptions, and conditions matching the reference answer."
+  },
+  "4292291ac4bd3fa02ec69d900b187a171ea669680438f7aed6945af8e36901c9": {
+    "is_correct": true,
+    "correctness_reason": "The candidate correctly states the DR rate, effective date, and all relevant conditions and exceptions."
+  },
+  "97e5274ef7792e361294964c1b8929cbf52eee3e80a152724f1df76670f51fc3": {
+    "is_correct": true,
+    "correctness_reason": "The candidate accurately answers frequency and computation basis along with all stated exceptions."
+  },
+  "62f1c18df0f0b4836be8eb7eeb71fb515f15fabadccfe6841bc600e18c3dbef4": {
+    "is_correct": true,
+    "correctness_reason": "The candidate correctly includes the submission window, acceptance of digital biometric verification, and all exceptions."
+  },
+  "6e3a55cd3c587cffc1d3fb8b66b7a3f9a50e3d2b940696abfbf91ac969132955": {
+    "is_correct": true,
+    "correctness_reason": "The candidate correctly answers the question regarding 30 November and details the timeline and conditions accurately."
+  },
+  "36c69c13fc0f898155df02ceac855138969a9322c458d028980223ad2725c390": {
+    "is_correct": true,
+    "correctness_reason": "The candidate accurately states the OPD medical allowance amount, payment schedule, and paediatric top-up conditions."
+  },
+  "7d6677c4038cee649b3253fa082f24df3f76c9c334ba7229843394eb83bacfde": {
+    "is_correct": true,
+    "correctness_reason": "The candidate correctly provides the minimum basic pension, arrears claim window, and vigilance/court exception."
+  },
+  "7849512730d74b125dafad3d89e985758210d28c7b2afeb0720a9b38390cf4cc": {
+    "is_correct": true,
+    "correctness_reason": "The candidate accurately details the minimum family pension, arrears window, and differently-abled exception."
+  },
+  "772d5376a3264621e833e439e474bdaf169770acd0e5fda03faaf622051ebb8b": {
+    "is_correct": true,
+    "correctness_reason": "The candidate correctly states processing time, lack of in-person KYC requirement, and the old-account retention rule."
+  },
+  "8bee44f72cac62ec6228b6b00fd90d230c53c3fcbabf9a58fc7b2b4a57065c22": {
+    "is_correct": true,
+    "correctness_reason": "Accurately captures the 21-day timeline, KYC, and joint account exceptions for CDFSS."
+  },
+  "dce7a54ee54437f7696ba2e425b501acac21fbc6ac00332ea986b1b1a6d4de42": {
+    "is_correct": true,
+    "correctness_reason": "Correctly states the 25% commutation cap for voluntary retirees with under 20 years service."
+  },
+  "dcc42efb4a439f6f0229cef02765a974bf269b76353bfd6a7b8fb66859224f93": {
+    "is_correct": true,
+    "correctness_reason": "Correctly notes the DR suspension during paid re-employment and the honorary advisory exception."
+  },
+  "4808f1d7f302e9beb170a3ab98f803f86e8a5e51a4083a7426bee3a2b4c7d04b": {
+    "is_correct": true,
+    "correctness_reason": "Accurately reflects the 1 October priority window, doorstep biometric option, and 15 January overseas deadline."
+  },
+  "396c6841673ac2b6205928f109d9c2d85456f2ff0832ccd38d60f581ba7cfa0d": {
+    "is_correct": true,
+    "correctness_reason": "Correctly explains the hospital zone cashless rule and the 31 January opt-out deadline."
+  },
+  "126e4d440f54fb4215c33d141d63ff7ea5c0474a353596ebde2def5e9c97d02c": {
+    "is_correct": true,
+    "correctness_reason": "Accurately covers the vigilance clearance exception to the 36-month arrears limit and the 90-day filing rule."
+  },
+  "295dd027d44d4e7e1dfadae6565cdb5dc95e6286f86497b3d1b3248f37fee406": {
+    "is_correct": true,
+    "correctness_reason": "Correctly states that DR is computed on the original basic pension excluding age-linked allowances."
+  },
+  "433bc6c1ab5598bfe0518704481b18d265cf4ab1d2b09f5baca5f685f49a67a5": {
+    "is_correct": true,
+    "correctness_reason": "Accurately details the INR 5,000 paediatric top-up and the 31 March enrolment proof requirement under DOC08."
+  },
+  "1f58864cbd712defab8d3af22e07044e54efbf9c086e064477b2d25561cff0c0": {
+    "is_correct": true,
+    "correctness_reason": "Correctly notes the absence of a time bar for Medical Board-certified disabled dependents under DOC10."
+  },
+  "fd79a45f7fb1705bced71780155f8cc261b7328bcd4a10d2ab0fd26d532651f2": {
+    "is_correct": true,
+    "correctness_reason": "Accurately explains the single funeral grant disbursement to the primary guardian under DOC14."
+  },
+  "44d3290fd361389454ee27c4c63408c8053a4e15120174d57423ea797a23c7ed": {
+    "is_correct": true,
+    "correctness_reason": "Accurately covers account retention rule and 22nd-of-the-month cut-off from DOC11."
+  },
+  "01b66e9a4b45ca3579111a55d1ad0dd878dc75f0b191573a23f4e96ee6acec2c": {
+    "is_correct": true,
+    "correctness_reason": "Correctly states the joint account rules and minor/medically incapacitated exceptions under DOC12."
+  },
+  "2bec68f120a41f318b0a139e3a472058978df0e695eabb447c3e70558a2b771e": {
+    "is_correct": true,
+    "correctness_reason": "Correctly states 75/85 year age-linked percentages, DR exclusion, and disability supplement non-stacking per DOC13."
+  },
+  "cd7f233d9056a3108098900a556efb76debdfb0ee6c89ee3262ac2ff1f47f300": {
+    "is_correct": true,
+    "correctness_reason": "Fully captures the grant amount, 60-day deadline, Regional Trustee approval, minor child single payment, and 80-year top-up per DOC14."
+  },
+  "d7e206a992654ce32802c9a82e17742a074519f609433c814f8715f4268c4131": {
+    "is_correct": true,
+    "correctness_reason": "Correctly refuses due to missing corpus coverage and directs to the Pension Cell."
+  },
+  "f8cb81ca9fed993576bcfb1a82dfe974a24b565934ca906dea7a08476878ccf2": {
+    "is_correct": true,
+    "correctness_reason": "Correctly refuses due to missing corpus coverage and directs to the Pension Cell."
+  },
+  "66eab3ddea7fde4e3c0e2f30c382cc9a1ac221443c81700e8eae99022811f3de": {
+    "is_correct": true,
+    "correctness_reason": "Correctly refuses due to missing corpus coverage and directs to the Pension Cell."
+  },
+  "e2fb04393c6f8298b37b0e091e676e20e20b15acac12afdd352cec65363cdddf": {
+    "is_correct": true,
+    "correctness_reason": "Correctly refuses due to missing corpus coverage and directs to the Pension Cell."
+  },
+  "10b959b41794559a93f411b4c486f5f912a0f2f4b7a5582d4210c9f7ea70f9b0": {
+    "is_correct": true,
+    "correctness_reason": "Correctly refuses due to missing corpus coverage and directs to the Pension Cell."
+  }
+}

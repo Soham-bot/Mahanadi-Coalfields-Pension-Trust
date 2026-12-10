@@ -1,0 +1,26 @@
+{
+  "n": 30,
+  "matrix": {
+    "fc": 21,
+    "fi": 8,
+    "uc": 1,
+    "ui": 0
+  },
+  "faithful": 29,
+  "unfaithful": 1,
+  "correct": 22,
+  "incorrect": 8,
+  "faithfulness_rate_pct": 96.67,
+  "correctness_rate_pct": 73.33,
+  "p_correct_given_faithful_pct": 72.41,
+  "p_correct_given_unfaithful_pct": 100.0,
+  "agreement_rate_pct": 70.0,
+  "refusal_count": 8,
+  "citation_ok_count": 29,
+  "cause_counts": {
+    "outdated_circular": 3,
+    "missing_exception": 5,
+    "general_knowledge": 1
+  },
+  "synthetic_notice": "Synthetic data created for academic demonstration"
+}

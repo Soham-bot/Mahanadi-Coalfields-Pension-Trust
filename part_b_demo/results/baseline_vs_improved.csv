@@ -1,0 +1,10 @@
+metric,baseline,improved,delta,synthetic_notice
+Faithfulness rate,96.67%,100.00%,+3.33 pp,Synthetic data created for academic demonstration
+Correctness rate,23.33%,100.00%,+76.67 pp,Synthetic data created for academic demonstration
+P(Correct | Faithful),24.14%,100.00%,+75.86 pp,Synthetic data created for academic demonstration
+P(Correct | Unfaithful),0.00%,0.00%,+0.00 pp,Synthetic data created for academic demonstration
+Agreement rate,26.67%,100.00%,+73.33 pp,Synthetic data created for academic demonstration
+Faithful & Correct (count),7,30,+23,Synthetic data created for academic demonstration
+Faithful & Incorrect (count),22,0,-22,Synthetic data created for academic demonstration
+Unfaithful & Correct (count),0,0,+0,Synthetic data created for academic demonstration
+Unfaithful & Incorrect (count),1,0,-1,Synthetic data created for academic demonstration

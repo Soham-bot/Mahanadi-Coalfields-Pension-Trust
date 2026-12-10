@@ -1,0 +1,5 @@
+scenario,fc,fi,uc,ui,refused,answered,correct_among_answered,faithfulness_among_answered
+Task 140.4 Final (Reference),313.5,46.5,15.5,24.5,0,400,82.25%,90.00%
+Beyond Task (i): Exception fix resolves 50% of 13 cases (+6.5 F&I -> F&C),320,40,15.5,24.5,0,400,83.88%,90.00%
+Beyond Task (ii): Refusal turns 24.5 newly grounded wrong answers into refusals,313.5,22,15.5,24.5,24.5,375.5,87.62%,89.35%
+Beyond Task (i + ii): Exception fix (50%) + Refusal of 24.5 cases,320,15.5,15.5,24.5,24.5,375.5,89.35%,89.35%

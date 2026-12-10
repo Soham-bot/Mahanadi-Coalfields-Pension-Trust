@@ -1,0 +1,20 @@
+Synthetic data created for academic demonstration (Case Study 120 - Part B).
+All schemes, circular numbers, dates, amounts, and rules below are fictional.
+
+Document ID: DOC01
+Circular No: SYN-CRSS-2021-01
+Title: Commutation of Basic Pension and Restoration Schedule (2021 Policy)
+Scheme: Coal Retiree Superannuation Scheme (CRSS)
+Issue Date: 2021-03-15
+Effective From: 2021-04-01
+Effective To: 2024-03-31
+Superseded By: DOC02
+
+1. Scope and Applicability
+This circular governs lump-sum commutation of monthly basic pension for members retiring under the Coal Retiree Superannuation Scheme (CRSS) between 1 April 2021 and 31 March 2024.
+
+2. Maximum Commutation and Restoration
+An eligible CRSS retiree may commute up to 30% of their sanctioned monthly basic pension at the time of retirement in exchange for a lump-sum payment calculated using the Trust actuarial factor table. The commuted portion of the monthly pension is deducted every month and shall be restored in full upon completion of 15 years from the date the commuted value was disbursed.
+
+3. Conditions and Exceptions
+Retirees who are medically boarded out of service are not eligible for lump-sum commutation unless they submit a fitness clearance certificate issued by the Trust Medical Panel within 30 days of retirement. Applications submitted more than six months after retirement require fresh medical evaluation at the pensioner's own expense before processing. Once disbursed, a commutation election cannot be cancelled or altered.
